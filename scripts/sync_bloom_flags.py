@@ -140,12 +140,22 @@ def main() -> None:
         "new": sum(1 for p in data["plants"] if p.get("new")),
     }
 
-    new_text = re.sub(
-        r"window\.AVAILABILITY\s*=\s*\{[\s\S]*\};\s*$",
-        lambda m: "window.AVAILABILITY = "
-        + json.dumps(data, indent=2, ensure_ascii=False).replace("</", "<\\/")
-        + ";\n",
-        text,
+    # Emit in exactly the shape regen_availability.py writes: the plants array is
+    # dumped on its own with indent=2 and spliced after "plants":, which puts the
+    # array elements at 2 spaces and their members at 4. Re-dumping the WHOLE
+    # object at indent=2 (the old code) indents every element two spaces deeper
+    # and turns a flags-only refresh into a 7,000-line reindent diff.
+    plants_json = json.dumps(data["plants"], indent=2, ensure_ascii=False)
+    new_text = (
+        "/* Native Sons Weekly Availability - generated */\n"
+        "/*global window */\n"
+        "window.AVAILABILITY = {\n"
+        f'  "week": {json.dumps(data["week"], ensure_ascii=False)},\n'
+        f'  "generated": {json.dumps(data["generated"], ensure_ascii=False)},\n'
+        f'  "source": {json.dumps(data["source"], ensure_ascii=False)},\n'
+        f'  "contact": {json.dumps(data["contact"], ensure_ascii=False)},\n'
+        f'  "plants": {plants_json}\n'
+        "};"
     )
     avail.write_text(new_text, encoding="utf-8")
 

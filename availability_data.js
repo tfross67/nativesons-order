@@ -1,8 +1,8 @@
 /* Native Sons Weekly Availability - generated */
 /*global window */
 window.AVAILABILITY = {
-  "week": "Week of December 7th, 2026",
-  "generated": "2026-12-04",
+  "week": "Week of December 14th, 2026",
+  "generated": "2026-12-11",
   "source": "Native Sons Wholesale Nursery weekly availability list",
   "contact": {"email": "orders@nativeson.com", "phone": "805.481.5996"},
   "plants": [
@@ -13,6 +13,11 @@ window.AVAILABILITY = {
       {
         "container": "4in",
         "price": 3.15,
+        "order": ""
+      },
+      {
+        "container": "1gal",
+        "price": 8.0,
         "order": ""
       }
     ],
@@ -120,6 +125,20 @@ window.AVAILABILITY = {
     "additional_info": "Similar to A. taygetea but slightly larger with luminous yellow flowers spring to fall. Deer resistant."
   },
   {
+    "botanical": "Achillea mill. 'Little Moonshine'",
+    "section": "perennials",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.15,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false
+  },
+  {
     "botanical": "Achillea millefolium 'Alba'",
     "section": "General Nursery",
     "sizes": [
@@ -147,35 +166,6 @@ window.AVAILABILITY = {
     "plant_type": "Perennial"
   },
   {
-    "botanical": "Achillea millefolium 'Island Pink'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Yarrow",
-    "origin": "California (Channel Islands)",
-    "height": "2-3'",
-    "width": "2-3'",
-    "hardiness": "0",
-    "exposure": "Full sun",
-    "flower_color": "Pink w/white centers",
-    "flower_time": "Spring - Summer - Fall",
-    "foliage": "Rich green, feathery",
-    "water": "Moderate",
-    "soil": "Well drained / tolerates heavier soils",
-    "special_uses": "Border planting\nCoastal Garden\nDry Garden\nSmall area groundcover\nSmall Gardens\nSmall area groundcover\nErosion control\nRock garden\nCut Flower",
-    "plant_type": "Perennial",
-    "description": "Dark green leaves with rich pink flowers blooming continually spring to fall. A vigorous native selection by Wayne Roderick from Santa Cruz Island that forms tight, spreading mats. An exceptional choice for use in meadows or mixed borders. May sometimes be sold as A. millefolium ‘Pink Island Form’. California.",
-    "additional_info": "Dark green leaves with rich pink flowers blooming continually spring to fall. A vigorous native selection by Wayne Roderick from Santa Cruz Island that forms tight, spreading mats. An exceptional choice for use in meadows or mixed borders. May sometimes be sold as A. millefolium ‘Pink Island Form’. California."
-  },
-  {
     "botanical": "Achillea millefolium 'Pomegranate'",
     "section": "General Nursery",
     "sizes": [
@@ -201,6 +191,34 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Accent\nBorder planting\nContainer planting\nAttracts butterflies\nRock garden\nCoastal garden",
     "plant_type": "Perennial"
+  },
+  {
+    "botanical": "Achillea x lewisii 'King Edward'",
+    "section": "perennials",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.15,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "Yarrow",
+    "origin": "Hybrid",
+    "height": "3-6\"",
+    "width": "12-18\"",
+    "hardiness": "0",
+    "exposure": "Full sun",
+    "flower_color": "Yellow",
+    "flower_time": "Spring - Summer",
+    "foliage": "Gray green",
+    "water": "Regular",
+    "soil": "Well drained",
+    "special_uses": "Rock Garden\nBorder Planting\nSmall area groundcover\nCut Flower\nContainer planting\nCoastal garden\nSmall area groundcover",
+    "plant_type": "Perennial",
+    "description": "Forms neat, flat cushions of gray-green foliage topped with heads of lemon-yellow flowers in spring and early summer."
   },
   {
     "botanical": "Acorus gramineus 'Ogon'",
@@ -379,35 +397,6 @@ window.AVAILABILITY = {
     "additional_info": "Burgundy-tinted large, glossy green leaves dwarf those of other Ajugas. The deep blue flowers are presented on 6-12” stems."
   },
   {
-    "botanical": "Aloysia triphylla",
-    "section": "herbs",
-    "sizes": [
-      {
-        "container": "4in",
-        "price": 3.15,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Lemon verbena",
-    "origin": "Argentina, Chile",
-    "height": "15-20’",
-    "width": "15-20'",
-    "hardiness": "20",
-    "exposure": "Full sun",
-    "flower_color": "White",
-    "flower_time": "Summer",
-    "foliage": "Green, lemon scented",
-    "water": "Infrequent",
-    "soil": "Well drained / tolerates heavier soils",
-    "special_uses": "Herb Garden\nCoastal Garden\nDry Garden\nScreen",
-    "plant_type": "Evergreen shrub",
-    "description": "Lemon verbena. Deciduous (evergreen in most California gardens) shrub or small tree 15’ by 20’ with lemon-scented foliage. White flowers appear in summer. Leggy without regular pruning. Plant in full sun with infrequent water. Hardy to 15F. Argentina, Chile.",
-    "additional_info": "Lemon verbena. Deciduous (evergreen in most California gardens) shrub or small tree 15’ by 20’ with lemon-scented foliage. White flowers appear in summer. Leggy without regular pruning. Plant in full sun with infrequent water. Hardy to 15F. Argentina, Chile."
-  },
-  {
     "botanical": "Alyogyne 'Ruth Bancroft'",
     "section": "General Nursery",
     "sizes": [
@@ -520,35 +509,6 @@ window.AVAILABILITY = {
     "additional_info": "Similar to Arabis ferdinandi-coburgi ‘Variegata’ but with gold and green variegation. This low, mat-forming perennial is good for containers, rock gardens and for carpeting between stepping stones. Hardy to 0F. Eastern Europe."
   },
   {
-    "botanical": "Arctostaphylos densiflora 'Howard McMinn'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 7.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Sonoma manzanita",
-    "origin": "Sonoma County, California",
-    "height": "4-6'",
-    "width": "6-8'",
-    "hardiness": "10",
-    "exposure": "Full sun",
-    "flower_color": "White",
-    "flower_time": "Fall - Winter",
-    "foliage": "Green, glossy texture",
-    "water": "Infrequent",
-    "soil": "Most soil types",
-    "special_uses": "Attracts Birds\nDry Garden\nBackground Planting\nHedge Planting\nScreen",
-    "plant_type": "Evergreen shrub",
-    "description": "Sonoma manzanita. This mounding 6’ shrub is perhaps the most often used manzanita in California gardens. Dependable and garden tolerant it can be utilized with confidence from Redding to San Diego. Profuse white flowers in mid-winter that fall to form a thin snow-like layer under mature plants. Hummingbirds feed heavily on the winter flowers. Hardy to 10 F. A. densiflora  is a narrow endemic in its native Sonoma county habitat.",
-    "additional_info": "Sonoma manzanita. This mounding 6’ shrub is perhaps the most often used manzanita in California gardens. Dependable and garden tolerant it can be utilized with confidence from Redding to San Diego. Profuse white flowers in mid-winter that fall to form a thin snow-like layer under mature plants. Hummingbirds feed heavily on the winter flowers. Hardy to 10 F. A. densiflora  is a narrow endemic in its native Sonoma county habitat."
-  },
-  {
     "botanical": "Arctostaphylos edmundsii 'Rosy Dawn'",
     "section": "General Nursery",
     "sizes": [
@@ -631,34 +591,6 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "A Nevin Smith introduction that may be a hybrid with A. canescens. Possesses gray-green leaves and purplish, cinnamon bark. Reaches approximately 10' tall."
-  },
-  {
-    "botanical": "Arctostaphylos manzanita 'St. Helena'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "15gal",
-        "price": 90.0,
-        "order": ""
-      }
-    ],
-    "common": "Manzanita",
-    "height": "8-10'",
-    "width": "8-10'",
-    "flower_color": "White",
-    "flower_time": "Winter - Spring",
-    "origin": "California",
-    "plant_type": "Evergreen shrub",
-    "exposure": "Full sun",
-    "foliage": "Gray green",
-    "water": "Infrequent",
-    "soil": "Well drained",
-    "hardiness": "10",
-    "description": "This selection was made by Nevin Smith from Mount St. Helena in Napa County.   Deer resistant.",
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "additional_info": "This selection was made by Nevin Smith from Mount St. Helena in Napa County.   Deer resistant."
   },
   {
     "botanical": "Arctostaphylos nipumu",
@@ -767,33 +699,6 @@ window.AVAILABILITY = {
     "water": "Moderate",
     "soil": "Well drained",
     "special_uses": "Rock garden\nBorder planting\nCoastal garden\nAttracts butterflies",
-    "plant_type": "Perennial"
-  },
-  {
-    "botanical": "Armeria maritima 'Düsseldorfer Stolz'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.5,
-        "order": ""
-      }
-    ],
-    "bloom": true,
-    "bud": false,
-    "new": false,
-    "common": "Thrift, Sea Pink",
-    "origin": "Europe",
-    "height": "8-12\"",
-    "width": "8-12\"",
-    "hardiness": "0",
-    "exposure": "Full sun",
-    "flower_color": "Dark Pink",
-    "flower_time": "Spring - Summer",
-    "foliage": "Green",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "special_uses": "Coastal garden\nContainer planting\nAttracts butterflies\nRock garden\nSmall area groundcover",
     "plant_type": "Perennial"
   },
   {
@@ -1022,35 +927,6 @@ window.AVAILABILITY = {
     "plant_type": "Evergreen shrub"
   },
   {
-    "botanical": "Bulbine frutescens (orange)",
-    "section": "succulents",
-    "sizes": [
-      {
-        "container": "4in",
-        "price": 3.15,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Bulbine stalked",
-    "origin": "South Africa",
-    "plant_type": "Succulent",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Orange",
-    "flower_time": "Spring - Summer - Fall",
-    "height": "8-12\"",
-    "width": "18-24\"",
-    "foliage": "Bright green",
-    "water": "Occasional",
-    "hardiness": "20",
-    "soil": "Well drained",
-    "special_uses": "Rock Garden\nContainer Planting\nAccent",
-    "description": "Bulbined stalked, Native of South Africa. Fast growing succulent with fleshy, linear green leaves in opposite rows and clasping stems at the base.  Forming spreading clumps, and producing racemes of star-shaped yellow & orange flowers from Spring-Fall. Growing up to a food tall and spreading 2' wide, makes a good choice for small ground cover areas, as well as for rock and dry gardens. Grows best in full sun on well drained soil.  Very important note!  Bulbine does not like wet feet, so always try to be moderate with watering it. Hardy to 20F.",
-    "additional_info": "Bulbined stalked, Native of South Africa. Fast growing succulent with fleshy, linear green leaves in opposite rows and clasping stems at the base.  Forming spreading clumps, and producing racemes of star-shaped yellow & orange flowers from Spring-Fall. Growing up to a food tall and spreading 2' wide, makes a good choice for small ground cover areas, as well as for rock and dry gardens. Grows best in full sun on well drained soil.  Very important note!  Bulbine does not like wet feet, so always try to be moderate with watering it. Hardy to 20F."
-  },
-  {
     "botanical": "Bulbine frutescens (yellow)",
     "section": "succulents",
     "sizes": [
@@ -1078,35 +954,6 @@ window.AVAILABILITY = {
     "special_uses": "Rock Garden\nContainer Planting\nAccent",
     "description": "Bulbined stalked, Native of South Africa. Fast growing succulent with fleshy, linear green leaves in opposite rows and clasping stems at the base.  Forming spreading clumps, and producing racemes of star-shaped yellow & orange flowers from Spring-Fall. Growing up to a food tall and spreading 2' wide, makes a good choice for small ground cover areas, as well as for rock and dry gardens. Grows best in full sun on well drained soil.  Very important note!  Bulbine does not like wet feet, so always try to be moderate with watering it. Hardy to 20F.",
     "additional_info": "Bulbined stalked, Native of South Africa. Fast growing succulent with fleshy, linear green leaves in opposite rows and clasping stems at the base.  Forming spreading clumps, and producing racemes of star-shaped yellow & orange flowers from Spring-Fall. Growing up to a food tall and spreading 2' wide, makes a good choice for small ground cover areas, as well as for rock and dry gardens. Grows best in full sun on well drained soil.  Very important note!  Bulbine does not like wet feet, so always try to be moderate with watering it. Hardy to 20F."
-  },
-  {
-    "botanical": "Calamagrostis foliosa",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.15,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Cape Mendocino reed grass",
-    "origin": "California",
-    "height": "1-2'",
-    "width": "2-3'",
-    "hardiness": "0",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Buff",
-    "flower_time": "Summer - Fall",
-    "foliage": "Gray green w/purple highlights",
-    "water": "Moderate",
-    "soil": "Most soil types",
-    "special_uses": "Border Planting\nSmall area groundcover\nSlope Planting\nRevegetation and Restoration\nCoastal Garden",
-    "plant_type": "Grass/grass-like perennial",
-    "description": "Cape Mendocino reed grass is a graceful perennial with blue-gray foliage clustered into loose mounds to 18 inches tall. Many of the leaf blades have a touch of purple which adds a delightful accent to this California native.  Purple panicles appear just above the foliage in mid spring and then turn tawny blond as they mature. It is best with some summer irrigation, perhaps moderately if in full sun, and only occasionally in partial shade. Cape Mendocino reed grass is useful bordering lawns, in mixed perennial bed, massed, or as a component of a coastal meadow. We don't recommended it for hot, interior climates. Hardy to 0F.",
-    "additional_info": "Cape Mendocino reed grass is a graceful perennial with blue-gray foliage clustered into loose mounds to 18 inches tall. Many of the leaf blades have a touch of purple which adds a delightful accent to this California native.  Purple panicles appear just above the foliage in mid spring and then turn tawny blond as they mature. It is best with some summer irrigation, perhaps moderately if in full sun, and only occasionally in partial shade. Cape Mendocino reed grass is useful bordering lawns, in mixed perennial bed, massed, or as a component of a coastal meadow. We don't recommended it for hot, interior climates. Hardy to 0F."
   },
   {
     "botanical": "Calandrinia spectabilis",
@@ -1192,35 +1039,6 @@ window.AVAILABILITY = {
     "additional_info": "AKA Leucophyta brownii 'Silver Sand'"
   },
   {
-    "botanical": "Calycanthus occidentalis",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 7.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Spice bush",
-    "origin": "California",
-    "plant_type": "Deciduous shrub",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Red brown",
-    "flower_time": "Spring - Summer",
-    "height": "10-15'",
-    "width": "6-8'",
-    "foliage": "Green to gold in fall, aromatic",
-    "water": "Regular",
-    "soil": "Rich soils",
-    "special_uses": "Water Gardens\nShade Garden\nBackground Planting\nFall Color",
-    "additional_info": "Spice bush. A deciduous shrub to 12’ with an 8’ spread. The bark is aromatic and the fragrant leaves turn a warm yellow in the fall. Reddish-brown flowers resembling small water lilies, 2” across, appear from April to August. Flowers smell like an aged wine barrel. Grows in full sun with some light shade in warm climates. Plant in deep, moist, humus-rich soil with moderate to occasional water. A tough, trouble-free native deserving of greater use in California gardens. Hardy to 0F. California.",
-    "hardiness": "0°F",
-    "description": "Spice bush. A deciduous shrub to 12’ with an 8’ spread. The bark is aromatic and the fragrant leaves turn a warm yellow in the fall. Reddish-brown flowers resembling small water lilies, 2” across, appear from April to August. Flowers smell like an aged wine barrel. Grows in full sun with some light shade in warm climates. Plant in deep, moist, humus-rich soil with moderate to occasional water. A tough, trouble-free native deserving of greater use in California gardens. Hardy to 0F. California."
-  },
-  {
     "botanical": "Campanula garganica 'Dickson's Gold'",
     "section": "General Nursery",
     "sizes": [
@@ -1253,33 +1071,6 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "A low spreading perennial to 6\" with small ivy-shaped golden leaves. Clusters of star-shaped blue flowers bloom in summer. Hardy to 10F."
-  },
-  {
-    "botanical": "Campanula poscharskyana 'Pink'",
-    "section": "perennials",
-    "sizes": [
-      {
-        "container": "4in",
-        "price": 3.15,
-        "order": ""
-      }
-    ],
-    "bloom": true,
-    "bud": false,
-    "new": false,
-    "common": "Serbian bellflower",
-    "origin": "Hybrid",
-    "height": "8-12\"",
-    "width": "18-24\"",
-    "hardiness": "0",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Pink, star shaped",
-    "flower_time": "Spring - Summer",
-    "foliage": "Green",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Container planting\nSmall area groundcover",
-    "plant_type": "Perennial"
   },
   {
     "botanical": "Carex divulsa 'Westfield'",
@@ -1425,6 +1216,62 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "Upright shrub to 6’ tall with an equal spread. This selection possesses large, glossy green leaves and pale blue to china blue blossoms from spring until autumn. Hardy to 0F."
+  },
+  {
+    "botanical": "Ceanothus 'Cynthia Postan'",
+    "section": "General Nursery",
+    "sizes": [
+      {
+        "container": "1gal",
+        "price": 6.35,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "California lilac",
+    "origin": "Garden hybrid (selected in England)",
+    "height": "6-8'",
+    "width": "6-8'",
+    "hardiness": "10",
+    "exposure": "Full sun",
+    "flower_color": "Rich blue, magenta buds",
+    "flower_time": "Spring",
+    "foliage": "Green, glossy texture",
+    "water": "Moderate",
+    "soil": "Well drained",
+    "special_uses": "Accent\nScreen\nHedge Planting\nBackground Planting\nCoastal Garden",
+    "plant_type": "Evergreen shrub",
+    "description": "Promising new selection from Lady Cynthia Postan at Cambridge University, England. This ceanothus resembles the form of ‘Concha’ (though in our experience a slower grower) and the flowers of ‘Wheeler Canyon’. The small, glossy dark-green leaves cloak upright, spreading branches and rich blue, subtly sweet blooms open from magenta buds to dust the entire shrub through the spring. Mature plants reach a manageable height and width of 6-8’ making this an ideal choice for urban and suburban landscapes. Hardy to 10F."
+  },
+  {
+    "botanical": "Ceanothus 'Dark Star'",
+    "section": "General Nursery",
+    "sizes": [
+      {
+        "container": "1gal",
+        "price": 6.35,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "California lilac",
+    "origin": "California",
+    "height": "4-6'",
+    "width": "10-15'",
+    "hardiness": "15",
+    "exposure": "Full sun",
+    "flower_color": "Cobalt blue",
+    "flower_time": "Spring",
+    "foliage": "Black green, quilted texture",
+    "water": "Occasional",
+    "soil": "Well drained",
+    "special_uses": "Coastal Garden\nDry Garden\nBackground Planting\nHedge Planting\nScreen\nLarge area groundcover\nAccent",
+    "plant_type": "Perennial",
+    "description": "A mid-sized selection to 6’ tall and equally wide with small, dark leaves that appear almost black-green from a distance. Flowers are a rich cobalt blue in spring. Sensitive to water molds, so best used in coastal gardens with well-drained soils. Upright and arching when young, it becomes more rounded in maturity. Hardy to 15F."
   },
   {
     "botanical": "Ceanothus 'Far Horizons'",
@@ -1689,6 +1536,11 @@ window.AVAILABILITY = {
         "container": "1gal",
         "price": 6.35,
         "order": ""
+      },
+      {
+        "container": "5gal",
+        "price": 20.0,
+        "order": ""
       }
     ],
     "bloom": false,
@@ -1944,35 +1796,6 @@ window.AVAILABILITY = {
     "plant_type": "Evergreen shrub"
   },
   {
-    "botanical": "Cleomella arborea",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 7.25,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Bladderpod",
-    "origin": "California",
-    "height": "3-4'",
-    "width": "3-4'",
-    "hardiness": "10",
-    "exposure": "Full sun",
-    "flower_color": "Yellow",
-    "flower_time": "Spring - Summer - Fall - Winter",
-    "foliage": "Green",
-    "water": "Infrequent",
-    "soil": "Well drained",
-    "special_uses": "Slope Planting\nBorder Planting",
-    "plant_type": "Evergreen shrub",
-    "description": "Synonyms: Isomeris arborea, Peritoma arborea. Large, showy inflated seed pods.",
-    "additional_info": "Synonyms: Isomeris arborea, Peritoma arborea. Large, showy inflated seed pods."
-  },
-  {
     "botanical": "Coleonema album",
     "section": "General Nursery",
     "sizes": [
@@ -2125,11 +1948,6 @@ window.AVAILABILITY = {
         "container": "4in",
         "price": 3.5,
         "order": ""
-      },
-      {
-        "container": "2gal",
-        "price": 16.5,
-        "order": ""
       }
     ],
     "bloom": false,
@@ -2263,6 +2081,20 @@ window.AVAILABILITY = {
     "additional_info": "Can be kept smaller with regular pruning."
   },
   {
+    "botanical": "Cuphea hyssop. 'Pink'",
+    "section": "perennials",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.15,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false
+  },
+  {
     "botanical": "Cuphea llavea 'Bat Face'",
     "section": "perennials",
     "sizes": [
@@ -2381,35 +2213,6 @@ window.AVAILABILITY = {
     "plant_type": "Fern"
   },
   {
-    "botanical": "Dymondia margaretae",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "4in",
-        "price": 3.15,
-        "order": ""
-      }
-    ],
-    "common": "Dymondia",
-    "height": "1-3\"",
-    "width": "18-24\"",
-    "flower_color": "Yellow",
-    "flower_time": "Summer",
-    "origin": "South Africa",
-    "plant_type": "Perennial",
-    "exposure": "Full sun",
-    "foliage": "Gray green w/white beneath",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "special_uses": "Small area groundcover\nCoastal Garden\nRock Garden\nSlope planting",
-    "hardiness": "15",
-    "description": "An evergreen perennial, growing in tight mats 2-3” deep and spreading to 20” by offsets. The leaves are narrow, 2-3” long and grayish-green above with rolled edges. When drought stressed the leaves turn up at the margins to show a cottony white underside. Summer flowers are minute yellow daisies and remain partially hidden by the foliage. This tough ground cover tolerates full sun, light shade, heat, reflected light and only occasional water once established. Plants spread more quickly with supplemental water. Best used in well-drained soils and coastal conditions. Excellent choice between paving blocks and stepping stones, in rock gardens or as a small-scale groundcover where it will endure light foot traffic. Hardy to 15F. South Africa.",
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "additional_info": "An evergreen perennial, growing in tight mats 2-3” deep and spreading to 20” by offsets. The leaves are narrow, 2-3” long and grayish-green above with rolled edges. When drought stressed the leaves turn up at the margins to show a cottony white underside. Summer flowers are minute yellow daisies and remain partially hidden by the foliage. This tough ground cover tolerates full sun, light shade, heat, reflected light and only occasional water once established. Plants spread more quickly with supplemental water. Best used in well-drained soils and coastal conditions. Excellent choice between paving blocks and stepping stones, in rock gardens or as a small-scale groundcover where it will endure light foot traffic. Hardy to 15F. South Africa."
-  },
-  {
     "botanical": "Echium candicans 'Star of Madeira'",
     "section": "General Nursery",
     "sizes": [
@@ -2437,32 +2240,31 @@ window.AVAILABILITY = {
     "new": false
   },
   {
-    "botanical": "Encelia californica 'Paleo Yellow'",
+    "botanical": "Epilobium californica 'Calistoga'",
     "section": "General Nursery",
     "sizes": [
       {
         "container": "1gal",
-        "price": 6.25,
+        "price": 6.5,
         "order": ""
       }
     ],
     "bloom": false,
     "bud": false,
     "new": false,
-    "common": "California bush sunflower",
+    "common": "California fuchsia",
     "origin": "California",
-    "height": "3-4'",
-    "width": "3-5'",
-    "hardiness": "25",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Pale yellow",
-    "flower_time": "Spring - Summer - Fall",
-    "foliage": "Green",
+    "height": "12-18\"",
+    "width": "3-4'",
+    "hardiness": "0",
+    "exposure": "Full sun",
+    "flower_color": "Red orange",
+    "flower_time": "Summer - Fall",
+    "foliage": "Gray",
     "water": "Occasional",
     "soil": "Well drained",
-    "plant_type": "Woody perennial - Subshrub",
-    "description": "Syn: Encelia conspersa.",
-    "additional_info": "Syn: Encelia conspersa."
+    "special_uses": "Dry Garden\nBorder Planting\nSlope Planting\nAttracts Butterflies\nAttracts Birds\nSmall area groundcover",
+    "plant_type": "Perennial"
   },
   {
     "botanical": "Erigeron x moerheimii",
@@ -2472,9 +2274,14 @@ window.AVAILABILITY = {
         "container": "4in",
         "price": 3.15,
         "order": ""
+      },
+      {
+        "container": "1gal",
+        "price": 6.25,
+        "order": ""
       }
     ],
-    "bloom": false,
+    "bloom": true,
     "bud": false,
     "new": false,
     "common": "Fleabane",
@@ -2664,8 +2471,8 @@ window.AVAILABILITY = {
     "section": "General Nursery",
     "sizes": [
       {
-        "container": "4in",
-        "price": 3.15,
+        "container": "1gal",
+        "price": 6.5,
         "order": ""
       }
     ],
@@ -3002,60 +2809,31 @@ window.AVAILABILITY = {
     "additional_info": "This graceful upright shrub features a profusion of tiny, dangling pink flowers turning reddish with age. While most literature has it growing to 10 feet tall, we have rarely seen it larger than 4 feet high in California gardens. Lovely addition to the shady border or as a container specimen. Resistant to fuchsia mite. Native from Mexico to Northern Guatemala."
   },
   {
-    "botanical": "Galvezia speciosa 'Boca Rosa'",
-    "section": "General Nursery",
+    "botanical": "Gaura lindheimeri 'Compact Pink'",
+    "section": "perennials",
     "sizes": [
       {
-        "container": "1gal",
-        "price": 6.25,
+        "container": "4in",
+        "price": 3.15,
         "order": ""
       }
     ],
     "bloom": false,
     "bud": false,
     "new": false,
-    "common": "Island bush snapdragon",
-    "origin": "California",
-    "height": "4-6'",
-    "width": "4-6'",
-    "hardiness": "10",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Red",
-    "flower_time": "Spring - Summer",
-    "foliage": "green",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Coastal Garden\nDry Garden\nAttracts Birds\nWoodland Planting\nBorder Planting",
-    "plant_type": "Perennial"
-  },
-  {
-    "botanical": "Galvezia speciosa 'Firecracker'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.25,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Island bush snapdragon",
-    "origin": "California",
-    "height": "4-6'",
-    "width": "4-6'",
-    "hardiness": "10",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Bright scarlet",
-    "flower_time": "Spring",
+    "common": "Wand Flower",
+    "origin": "Hybrid",
+    "height": "12-18\"",
+    "width": "12-18\"",
+    "hardiness": "0",
+    "exposure": "Full sun",
+    "flower_color": "Pink",
+    "flower_time": "Spring - Summer - Fall",
     "foliage": "Green",
     "water": "Moderate",
-    "soil": "Most soil types",
-    "special_uses": "Border Planting",
-    "plant_type": "Evergreen shrub",
-    "description": "Selected for its compact form and bright red flowers.",
-    "additional_info": "Selected for its compact form and bright red flowers."
+    "soil": "Well drained",
+    "special_uses": "Rock garden\nContainer planting\nCut Flower",
+    "plant_type": "Perennial"
   },
   {
     "botanical": "Geranium x cantabrigiense 'Biokovo'",
@@ -3064,6 +2842,11 @@ window.AVAILABILITY = {
       {
         "container": "4in",
         "price": 3.15,
+        "order": ""
+      },
+      {
+        "container": "1gal",
+        "price": 6.85,
         "order": ""
       }
     ],
@@ -3197,6 +2980,33 @@ window.AVAILABILITY = {
     "plant_type": "Evergreen shrub"
   },
   {
+    "botanical": "Hebe buchananii 'Minor'",
+    "section": "General Nursery",
+    "sizes": [
+      {
+        "container": "1gal",
+        "price": 7.0,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": true,
+    "common": "Dwarf Boxleaf Hebe",
+    "origin": "New Zealand",
+    "height": "3-6\"",
+    "width": "18-24\"",
+    "hardiness": "0",
+    "exposure": "Full sun - Partial shade",
+    "flower_color": "White",
+    "flower_time": "Summer",
+    "foliage": "Green",
+    "water": "Moderate",
+    "soil": "Well drained",
+    "special_uses": "Attracts butterflies",
+    "plant_type": "Perennial"
+  },
+  {
     "botanical": "Helianthemum 'Belgravia Rose'",
     "section": "General Nursery",
     "sizes": [
@@ -3282,12 +3092,12 @@ window.AVAILABILITY = {
     "section": "herbs",
     "sizes": [
       {
-        "container": "4in",
-        "price": 3.15,
+        "container": "1gal",
+        "price": 6.25,
         "order": ""
       }
     ],
-    "bloom": false,
+    "bloom": true,
     "bud": false,
     "new": false,
     "common": "Sunrise Mojito mint",
@@ -3364,33 +3174,6 @@ window.AVAILABILITY = {
     "special_uses": "Bog Planting\nWater Gardens\nContainer Planting\nBorder planting\nShade Garden\nAccent",
     "description": "A striking cultivar with exceptional blue foliage and a vigorous habit. Dark chocolate flowers appear at the tips of the foliage through summer and fall. In our experience plants are shorter than the type but spread over time. Plant alongside ponds and streams or in containers where its vertical form and cool color can be appreciated. A San Marcos Growers introduction. Hardy to 0F.",
     "additional_info": "A striking cultivar with exceptional blue foliage and a vigorous habit. Dark chocolate flowers appear at the tips of the foliage through summer and fall. In our experience plants are shorter than the type but spread over time. Plant alongside ponds and streams or in containers where its vertical form and cool color can be appreciated. A San Marcos Growers introduction. Hardy to 0F."
-  },
-  {
-    "botanical": "Kniphofia 'Christmas Cheer'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.25,
-        "order": ""
-      }
-    ],
-    "bloom": true,
-    "bud": false,
-    "new": false,
-    "common": "Torch lily",
-    "origin": "South Africa",
-    "height": "2-3'",
-    "width": "3-4'",
-    "hardiness": "15",
-    "exposure": "Full sun",
-    "flower_color": "Red orange",
-    "flower_time": "Fall - Winter",
-    "foliage": "green",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Coastal Garden\nContainer Planting\nBorder Planting\nSlope Planting\nAccent",
-    "plant_type": "Perennial"
   },
   {
     "botanical": "Lavandula 'Avonview'",
@@ -3583,6 +3366,34 @@ window.AVAILABILITY = {
     "additional_info": "Woolly lavender. Bold perennial to 3’ with woolly leaves and a strong menthol fragrance. The felted leaves are adapted to dry conditions and dampness contributes readily to fungal diseases. For this reason exercise care in placement to assure full sun and good air circulation. In Lavender Sweet Lavender, Judyth McLeod says, “[It] thoroughly dislikes heavy rains, looking miserable as a white kitten that has been caught in a storm.” Deep-purple flowers appear on 3-4’ stalks. Also be sure to provide excellent drainage. Hardy to 10F. Spain."
   },
   {
+    "botanical": "Lavandula stoechas",
+    "section": "General Nursery",
+    "sizes": [
+      {
+        "container": "1gal",
+        "price": 6.35,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "Spanish Lavender",
+    "origin": "Spain to Greece",
+    "height": "2-3'",
+    "width": "18-24\"",
+    "hardiness": "20",
+    "exposure": "Full sun",
+    "flower_color": "Purple",
+    "flower_time": "Spring - Summer - Fall",
+    "foliage": "Gray green",
+    "water": "Moderate",
+    "soil": "Well drained",
+    "special_uses": "Rock Garden\nHerb Garden\nDry garden\nBorder planting",
+    "plant_type": "Perennial",
+    "description": "Deer resistant."
+  },
+  {
     "botanical": "Lavandula stoechas 'Anouk Supreme'",
     "section": "General Nursery",
     "sizes": [
@@ -3660,35 +3471,6 @@ window.AVAILABILITY = {
     "water": "Occasional",
     "soil": "Well drained",
     "plant_type": "Woody perennial - Subshrub"
-  },
-  {
-    "botanical": "Lavandula x intermedia 'Grosso'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 20.0,
-        "order": ""
-      }
-    ],
-    "common": "Lavender",
-    "height": "2-3'",
-    "width": "2-3'",
-    "flower_color": "Deep purple",
-    "flower_time": "Summer",
-    "origin": "Garden hybrid",
-    "plant_type": "Woody perennial/subshrub",
-    "exposure": "Full sun",
-    "foliage": "Gray green",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Herb Garden\nBorder Planting",
-    "hardiness": "15",
-    "description": "Thick spikes with profusely-flowering, deep purple flowers. Plants grow to 3’ when flowering, with an equal spread. Hardy to 15F. Deer resistant.",
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "additional_info": "Thick spikes with profusely-flowering, deep purple flowers. Plants grow to 3’ when flowering, with an equal spread. Hardy to 15F. Deer resistant."
   },
   {
     "botanical": "Lavandula x intermedia 'Phenomenal'",
@@ -4117,35 +3899,6 @@ window.AVAILABILITY = {
     "plant_type": "Evergreen shrub"
   },
   {
-    "botanical": "Leymus condensatus 'Canyon Prince'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 20.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Giant wild rye",
-    "origin": "San Miguel Island, California",
-    "height": "3-4'",
-    "width": "3-4'",
-    "hardiness": "10",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Powder blue, maturing to wheat",
-    "flower_time": "Summer - Fall",
-    "foliage": "Steely blue green",
-    "water": "Moderate",
-    "soil": "Most soil types",
-    "special_uses": "Revegetation and Restoration\nDry Garden\nCoastal Garden\nBorder Planting\nAccent",
-    "plant_type": "Grass/grass-like perennial",
-    "description": "‘Canyon Prince’ wild rye. Similar to the species, but with intense blue-gray foliage, this popular selection was made on Prince Islet off of San Miguel Island by the Santa Barbara Botanic Garden. Growing to only 3’ it is perhaps better suited for smaller gardens, though it still possesses the aggressive spreading nature of the species. It is also less free-flowering than the species but just as tolerant of a wide range of conditions.",
-    "additional_info": "‘Canyon Prince’ wild rye. Similar to the species, but with intense blue-gray foliage, this popular selection was made on Prince Islet off of San Miguel Island by the Santa Barbara Botanic Garden. Growing to only 3’ it is perhaps better suited for smaller gardens, though it still possesses the aggressive spreading nature of the species. It is also less free-flowering than the species but just as tolerant of a wide range of conditions."
-  },
-  {
     "botanical": "Machaerina rubiginosa 'Variegata'",
     "section": "General Nursery",
     "sizes": [
@@ -4344,6 +4097,34 @@ window.AVAILABILITY = {
     "new": false
   },
   {
+    "botanical": "Nepeta racemosa 'Walker's Low'",
+    "section": "herbs",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.15,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "Catmint",
+    "origin": "Caucusus, Iran",
+    "height": "12-18\"",
+    "width": "1-2'",
+    "hardiness": "0",
+    "exposure": "Full sun",
+    "flower_color": "Deep lavender blue",
+    "flower_time": "Summer",
+    "foliage": "Gray green, aromatic",
+    "water": "Moderate",
+    "soil": "Well drained",
+    "special_uses": "Border Planting\nSmall area groundcover\nHerb Garden",
+    "plant_type": "Perennial",
+    "description": "Spreading form to 2’ across holding deep lavender-blue flowers from May to September and maintaining a clean appearance throughout the season. Cut plants back in August for repeat blooming in fall. Hardy to 0F."
+  },
+  {
     "botanical": "Oenothera fruticosa 'African Sun'",
     "section": "General Nursery",
     "sizes": [
@@ -4408,33 +4189,6 @@ window.AVAILABILITY = {
     "new": false
   },
   {
-    "botanical": "Olea europaea 'Skylark Dwarf'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "15gal",
-        "price": 90.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Olive",
-    "origin": "Mediterranean",
-    "height": "8-10'",
-    "width": "8-10'",
-    "hardiness": "15",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Cream",
-    "flower_time": "Summer",
-    "foliage": "Gray green",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "special_uses": "Accent\nCoastal garden\nDry garden",
-    "plant_type": "Evergreen shrub"
-  },
-  {
     "botanical": "Pelargonium 'Bronze Little Leaf'",
     "section": "General Nursery",
     "sizes": [
@@ -4486,6 +4240,34 @@ window.AVAILABILITY = {
     "water": "Regular",
     "soil": "Well drained",
     "plant_type": "Perennial"
+  },
+  {
+    "botanical": "Pelargonium crispum 'Cy's Sunburst'",
+    "section": "General Nursery",
+    "sizes": [
+      {
+        "container": "1gal",
+        "price": 7.0,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "Cy's Sunburst scented geranium",
+    "origin": "South Africa",
+    "height": "18-24\"",
+    "width": "12-18\"",
+    "hardiness": "20",
+    "exposure": "Full sun - Partial shade",
+    "flower_color": "Pink",
+    "flower_time": "Spring - Summer - Fall",
+    "foliage": "Green with yellow edges, scented",
+    "water": "Moderate",
+    "soil": "Well drained",
+    "special_uses": "Container planting\nBorder planting",
+    "plant_type": "Perennial",
+    "description": "A sport of 'Golden Well Sweep' intorduced by Cyril Hyde. Small ruffled, crimped light-green leaves with bright sunny-yellow  or gold margins."
   },
   {
     "botanical": "Pellaea falcata",
@@ -4661,6 +4443,11 @@ window.AVAILABILITY = {
     "section": "General Nursery",
     "sizes": [
       {
+        "container": "1gal",
+        "price": 6.5,
+        "order": ""
+      },
+      {
         "container": "5gal",
         "price": 20.0,
         "order": ""
@@ -4768,6 +4555,62 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "A sport of Platt's Black.  Black Adder's leaves are deep burgundy black with a high gloss overlay. Narrow leaves stand tall ,with a charming drape a the tips."
+  },
+  {
+    "botanical": "Phyla 'Pink'",
+    "section": "perennials",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.15,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false
+  },
+  {
+    "botanical": "Phyla 'White'",
+    "section": "perennials",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.15,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false
+  },
+  {
+    "botanical": "Phyla nodiflora",
+    "section": "perennials",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.15,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "Frogfruit",
+    "origin": "Tropics and subtropics",
+    "height": "3-6\"",
+    "width": "2-3'",
+    "hardiness": "30",
+    "exposure": "Full sun",
+    "flower_color": "Pink",
+    "flower_time": "Summer",
+    "foliage": "Green",
+    "water": "Occasional",
+    "soil": "Well drained",
+    "special_uses": "Dry Garden\nLarge area groundcover\nSlope Planting",
+    "plant_type": "Perennial",
+    "description": "Drought tolerant. Formerly Lippia nodifera."
   },
   {
     "botanical": "Pittosporum eugenioides 'Variegatum'",
@@ -4908,39 +4751,6 @@ window.AVAILABILITY = {
     "plant_type": "Evergreen shrub",
     "description": "A large shrub or small tree to ten feet tall by four feet wide, that is easily pruned into a desired form. Its handsome, clean foliage and erect trunk add a formal flavor to the grade. New twigs are often dark brown or black, adding an ornamental contrast to the inch-long, variegated green and ivory leaves. Should be kept in well-drained soil with only moderate watering once established and will do well in full sun and/or partial shade. Watch for aphids and other piercing or sucking insects that will disfigure new growth. Hardy to 20F.",
     "additional_info": "A large shrub or small tree to ten feet tall by four feet wide, that is easily pruned into a desired form. Its handsome, clean foliage and erect trunk add a formal flavor to the grade. New twigs are often dark brown or black, adding an ornamental contrast to the inch-long, variegated green and ivory leaves. Should be kept in well-drained soil with only moderate watering once established and will do well in full sun and/or partial shade. Watch for aphids and other piercing or sucking insects that will disfigure new growth. Hardy to 20F."
-  },
-  {
-    "botanical": "Pittosporum tenuifolium 'Jade'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 24.0,
-        "order": ""
-      },
-      {
-        "container": "15gal",
-        "price": 90.0,
-        "order": ""
-      }
-    ],
-    "common": "Tawhiwhi, Kohuhu",
-    "height": "8-10'",
-    "width": "4-6'",
-    "flower_color": "Inconspicuous",
-    "flower_time": "Spring - Summer",
-    "origin": "New Zealand",
-    "plant_type": "Evergreen tree",
-    "exposure": "Full sun",
-    "foliage": "Bright green",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "hardiness": "20",
-    "description": "Dense foliage makes this an excellent screen or hedge.  Compact size is ideal for smaller gardens.",
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "additional_info": "Dense foliage makes this an excellent screen or hedge.  Compact size is ideal for smaller gardens."
   },
   {
     "botanical": "Plectranthus montanus",
@@ -5324,63 +5134,6 @@ window.AVAILABILITY = {
     "additional_info": "Rigid, upright branches grow to 4’ tall, to 6’ in favorable sites, and feature rich blue flowers in late winter. Rich green leaves are larger than the prostrate forms. Suitable as an attractive, tall, narrow screen. Deer resistant."
   },
   {
-    "botanical": "Ruschia lineolata 'Nana'",
-    "section": "succulents",
-    "sizes": [
-      {
-        "container": "4in",
-        "price": 3.15,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Dwarf Carpet of Stars",
-    "origin": "South Africa",
-    "height": "2\"",
-    "width": "1-2'",
-    "hardiness": "25",
-    "exposure": "Full sun/ light shade",
-    "flower_color": "Pink and white",
-    "flower_time": "Spring - Summer - Fall",
-    "foliage": "Green",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "plant_type": "Succulent",
-    "description": "More compact than straight lineolata.",
-    "additional_info": "More compact than straight lineolata."
-  },
-  {
-    "botanical": "Sagina subulata 'Lime Moss'",
-    "section": "perennials",
-    "sizes": [
-      {
-        "container": "4in",
-        "price": 3.15,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Scotch Moss",
-    "origin": "Europe",
-    "height": "3-6\"",
-    "width": "6-8\"",
-    "hardiness": "0",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "White",
-    "flower_time": "Summer",
-    "foliage": "Lime green",
-    "water": "Regular",
-    "soil": "Well drained",
-    "special_uses": "Small area groundcover",
-    "plant_type": "Perennial",
-    "description": "Full sun to partial shade; afternoon shade is helpful in hotter climates. Tolerates varying amounts of foot traffic.",
-    "additional_info": "Full sun to partial shade; afternoon shade is helpful in hotter climates. Tolerates varying amounts of foot traffic."
-  },
-  {
     "botanical": "Salvia 'Hot Lips'",
     "section": "General Nursery",
     "sizes": [
@@ -5408,6 +5161,33 @@ window.AVAILABILITY = {
     "plant_type": "Perennial",
     "description": "Sage.  A unique sage which adds sparkling effect in the summer garden with its wonderful two-toned red and white flowers.  Fast growing salvia from 2' tall with an equal spread.  It can adapt to full sun as well as on part shade with minimal irrigation.  Attractive to hummingbirds and hardy to 15F.",
     "additional_info": "Sage.  A unique sage which adds sparkling effect in the summer garden with its wonderful two-toned red and white flowers.  Fast growing salvia from 2' tall with an equal spread.  It can adapt to full sun as well as on part shade with minimal irrigation.  Attractive to hummingbirds and hardy to 15F."
+  },
+  {
+    "botanical": "Salvia 'Karla'",
+    "section": "General Nursery",
+    "sizes": [
+      {
+        "container": "1gal",
+        "price": 6.5,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "Karla's sage",
+    "origin": "Garden hybrid",
+    "height": "2-3'",
+    "width": "2-3'",
+    "hardiness": "25",
+    "exposure": "Full sun",
+    "flower_color": "Pink",
+    "flower_time": "Spring - Summer - Fall",
+    "foliage": "Green",
+    "water": "Moderate",
+    "soil": "Well drained",
+    "plant_type": "Woody perennial - Subshrub",
+    "description": "Cross between S. 'Waverly' and S. chiapensis."
   },
   {
     "botanical": "Salvia chamaedryoides",
@@ -5694,35 +5474,6 @@ window.AVAILABILITY = {
     "additional_info": "Very compact. Very light flowering which helps to conserve its tight form."
   },
   {
-    "botanical": "Santolina chamaecyparissus var. nana",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.15,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Lavender cotton",
-    "origin": "Mediterranean",
-    "height": "8-12\"",
-    "width": "2-3'",
-    "hardiness": "0",
-    "exposure": "Full sun",
-    "flower_color": "Bright yellow",
-    "flower_time": "Summer",
-    "foliage": "White gray",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Small area groundcover\nDry Garden\nHerb Garden\nTrellis/Wall Planting\nBorder Planting",
-    "plant_type": "Woody perennial/subshrub",
-    "description": "Lavender cotton. Smaller version to 12” high and 2-3’ wide. Brittle, woody stems are densely clothed with rough, finely divided, whitish-gray leaves. Bright yellow, button-like flowers appear in summer. Western and Central Mediterranean. Deer resistant.",
-    "additional_info": "Lavender cotton. Smaller version to 12” high and 2-3’ wide. Brittle, woody stems are densely clothed with rough, finely divided, whitish-gray leaves. Bright yellow, button-like flowers appear in summer. Western and Central Mediterranean. Deer resistant."
-  },
-  {
     "botanical": "Santolina magonica",
     "section": "General Nursery",
     "sizes": [
@@ -5888,33 +5639,6 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "Formerly S. 'Athoum'"
-  },
-  {
-    "botanical": "Sedum dasyphyllum 'Major'",
-    "section": "Succulents (4\")",
-    "sizes": [
-      {
-        "container": "4in",
-        "price": 3.15,
-        "order": ""
-      }
-    ],
-    "common": "Stonecrop",
-    "height": "1-3\"",
-    "width": "12-18\"",
-    "flower_color": "White, streaked pink",
-    "flower_time": "Summer",
-    "origin": "Mediterranean",
-    "plant_type": "Perennial",
-    "exposure": "Full sun",
-    "foliage": "Blue gray",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "special_uses": "Rock Garden\nCoastal Garden\nDry Garden\nSmall area groundcover\nContainer Planting",
-    "hardiness": "10",
-    "bloom": false,
-    "bud": false,
-    "new": false
   },
   {
     "botanical": "Sedum hispanicum 'Purpureum'",
@@ -6341,6 +6065,11 @@ window.AVAILABILITY = {
         "container": "1gal",
         "price": 6.35,
         "order": ""
+      },
+      {
+        "container": "2gal",
+        "price": 18.0,
+        "order": ""
       }
     ],
     "bloom": false,
@@ -6361,35 +6090,6 @@ window.AVAILABILITY = {
     "plant_type": "Perennial",
     "description": "'Newleaze Coral' is a small shrub with an upright habit and generous quantities of 1\", cupped, silky-textured flowers that will bloom until the first frost. They will not tolerate damp soil in winter. Wait until spring to prune, when new shoots are visible. Sun-loving, they will only tolerate light dappled shade. Suggested companion: Melianthus major.",
     "additional_info": "'Newleaze Coral' is a small shrub with an upright habit and generous quantities of 1\", cupped, silky-textured flowers that will bloom until the first frost. They will not tolerate damp soil in winter. Wait until spring to prune, when new shoots are visible. Sun-loving, they will only tolerate light dappled shade. Suggested companion: Melianthus major."
-  },
-  {
-    "botanical": "Stachys byzantina 'Silver Carpet'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.25,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Lamb’s ear",
-    "origin": "Garden hybrid",
-    "height": "8-12\"",
-    "width": "2-3'",
-    "hardiness": "0",
-    "exposure": "Full sun",
-    "flower_color": "Lavender pink",
-    "flower_time": "Summer",
-    "foliage": "Silver white, velvet texture",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Border Planting\nSmall area groundcover",
-    "plant_type": "Perennial",
-    "description": "A compact selection to 5” high with a 3’ spread forming a tidy dense mound. Silver leaves are slightly smaller than the species. Full sun or part shade with moderate to occasional water. Hardy to 0F. Deer resistant.",
-    "additional_info": "A compact selection to 5” high with a 3’ spread forming a tidy dense mound. Silver leaves are slightly smaller than the species. Full sun or part shade with moderate to occasional water. Hardy to 0F. Deer resistant."
   },
   {
     "botanical": "Tagetes lemmonii 'Compacta'",
@@ -6560,35 +6260,6 @@ window.AVAILABILITY = {
     "additional_info": "deer resistant and drought tolerant"
   },
   {
-    "botanical": "Teucrium fruticans 'Azureum'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 20.0,
-        "order": ""
-      }
-    ],
-    "common": "Bush germander",
-    "height": "3-4'",
-    "width": "4-6'",
-    "flower_color": "Blue",
-    "flower_time": "Summer",
-    "origin": "Western Mediterranean (Iberia)",
-    "plant_type": "Woody perennial/subshrub",
-    "exposure": "Full sun",
-    "foliage": "Silver gray",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Background Planting\nCoastal Garden\nBorder Planting\nRevegetation and Restoration",
-    "hardiness": "10",
-    "description": "Wall germander. Perennial herb or sub-shrub to 3-4'  tall, spreading to 4-6’. Upright, woody stems are covered in small, dark green, toothed leaves. Colorful spikes of lavender-purple flowers appear above the foliage from summer to fall. Useful as a border, for low knot garden hedges, edging or even massed as a small-scale groundcover. Shear once or twice a year for a tidy appearance. Prefers low to moderate amounts of supplemental water, tolerates heat and attracts bees. Hardy to 15F. Europe to Caucasus.",
-    "bloom": true,
-    "bud": false,
-    "new": false,
-    "additional_info": "Wall germander. Perennial herb or sub-shrub to 3-4'  tall, spreading to 4-6’. Upright, woody stems are covered in small, dark green, toothed leaves. Colorful spikes of lavender-purple flowers appear above the foliage from summer to fall. Useful as a border, for low knot garden hedges, edging or even massed as a small-scale groundcover. Shear once or twice a year for a tidy appearance. Prefers low to moderate amounts of supplemental water, tolerates heat and attracts bees. Hardy to 15F. Europe to Caucasus."
-  },
-  {
     "botanical": "Thamnochortus insignis",
     "section": "General Nursery",
     "sizes": [
@@ -6737,11 +6408,6 @@ window.AVAILABILITY = {
         "container": "4in",
         "price": 3.15,
         "order": ""
-      },
-      {
-        "container": "1gal",
-        "price": 6.15,
-        "order": ""
       }
     ],
     "bloom": false,
@@ -6818,6 +6484,33 @@ window.AVAILABILITY = {
     "plant_type": "Perennial",
     "description": "Short-lived perennial with scented 2” flowers colored with a creamy face and edged with narrow soft purple borders and don’t forget the tiny orange eye. These cheerful colors are held on 4” stems most of the year in our garden and act as a strong winter anti-depressant! Full sun or light shade with regular water. Hardy to 10F. Garden origin.",
     "additional_info": "Short-lived perennial with scented 2” flowers colored with a creamy face and edged with narrow soft purple borders and don’t forget the tiny orange eye. These cheerful colors are held on 4” stems most of the year in our garden and act as a strong winter anti-depressant! Full sun or light shade with regular water. Hardy to 10F. Garden origin."
+  },
+  {
+    "botanical": "Viola odorata f. rubra",
+    "section": "perennials",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.15,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "Sweet violet",
+    "origin": "Europe",
+    "height": "3-6\"",
+    "width": "8-12\"",
+    "hardiness": "20",
+    "exposure": "Full sun",
+    "flower_color": "Rose pink",
+    "flower_time": "Spring - Summer",
+    "foliage": "Green",
+    "water": "Regular",
+    "soil": "Well drained",
+    "special_uses": "Attracts butterflies\nBorder planting\nContainer planting\nCut Flower",
+    "plant_type": "Perennial"
   },
   {
     "botanical": "Washingtonia filifera",
@@ -7001,35 +6694,6 @@ window.AVAILABILITY = {
     "additional_info": "Bright emerald green leaves darken slightly as they mature."
   },
   {
-    "botanical": "Woodwardia fimbriata",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 7.25,
-        "order": ""
-      }
-    ],
-    "common": "Giant chain fern",
-    "height": "8-10'",
-    "width": "6-8’",
-    "flower_color": "N/A",
-    "flower_time": "N/A",
-    "origin": "Western British Columbia to Southern California",
-    "plant_type": "Fern",
-    "exposure": "Filtered shade",
-    "foliage": "Apple green",
-    "water": "Regular",
-    "soil": "Most soil types",
-    "special_uses": "Shade Garden\nWoodland Planting\nContainer Planting\nScreen\nCalifornia Native",
-    "hardiness": "10",
-    "description": "Giant chain fern. Large native fern, potentially growing to 9’ tall, though usually much smaller in a garden setting. A vigorous, fast-growing species with coarse, light green fronds rising from a woody basal clump, the giant chain fern makes a strong upright silhouette that offers dramatic flair against a shaded wall. Suitable beside ponds or streams or for understory plantings with other woodland species; lilies growing up through the fronds make for an alluring combination. Best in part shade, but well-watered specimens will tolerate a surprising amount of sun. In shaded positions established plants are quite drought tolerant. Cut older fronds to the base to encourage lush springtime growth. Hardy to 10F. Western British Columbia to Southern California.",
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "additional_info": "Giant chain fern. Large native fern, potentially growing to 9’ tall, though usually much smaller in a garden setting. A vigorous, fast-growing species with coarse, light green fronds rising from a woody basal clump, the giant chain fern makes a strong upright silhouette that offers dramatic flair against a shaded wall. Suitable beside ponds or streams or for understory plantings with other woodland species; lilies growing up through the fronds make for an alluring combination. Best in part shade, but well-watered specimens will tolerate a surprising amount of sun. In shaded positions established plants are quite drought tolerant. Cut older fronds to the base to encourage lush springtime growth. Hardy to 10F. Western British Columbia to Southern California."
-  },
-  {
     "botanical": "Yucca rostrata 'Sapphire Skies'",
     "section": "General Nursery",
     "sizes": [
@@ -7057,6 +6721,33 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "Deer resistant."
+  },
+  {
+    "botanical": "Zephyranthes flavissima",
+    "section": "perennials",
+    "sizes": [
+      {
+        "container": "4in",
+        "price": 3.5,
+        "order": ""
+      }
+    ],
+    "bloom": false,
+    "bud": false,
+    "new": false,
+    "common": "Rain lily",
+    "origin": "South America",
+    "height": "6-8\"",
+    "width": "8-12\"",
+    "hardiness": "0",
+    "exposure": "Full sun - Partial shade",
+    "flower_color": "Bright yellow",
+    "flower_time": "Summer",
+    "foliage": "Green",
+    "water": "Moderate",
+    "soil": "Most soil types",
+    "special_uses": "Container planting\nBorder planting",
+    "plant_type": "Perennial"
   }
 ]
 };

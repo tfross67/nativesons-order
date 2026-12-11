@@ -87,7 +87,8 @@ window.AVAILABILITY = {
     "soil": "Most soil types",
     "special_uses": "Coastal Garden\nDry Garden\nSlope Planting\nScreen\nHedge Planting\nAttracts birds",
     "plant_type": "Evergreen shrub",
-    "description": "Drought resistant, tolerant of clay soils, lime soils and salt spray"
+    "description": "Drought resistant, tolerant of clay soils, lime soils and salt spray",
+    "additional_info": "Drought resistant, tolerant of clay soils, lime soils and salt spray"
   },
   {
     "botanical": "Achillea 'Moonshine'",
@@ -115,7 +116,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Border planting\nSmall Gardens\nCut Flower\nCoastal garden\nRock garden",
     "plant_type": "Perennial",
-    "description": "Similar to A. taygetea but slightly larger with luminous yellow flowers spring to fall. Deer resistant."
+    "description": "Similar to A. taygetea but slightly larger with luminous yellow flowers spring to fall. Deer resistant.",
+    "additional_info": "Similar to A. taygetea but slightly larger with luminous yellow flowers spring to fall. Deer resistant."
   },
   {
     "botanical": "Achillea millefolium 'Alba'",
@@ -430,7 +432,8 @@ window.AVAILABILITY = {
     "water": "Occasional",
     "soil": "Well drained",
     "plant_type": "Evergreen shrub",
-    "description": "Hybrid between Alyogyne huegelii and Alyogyne hakeifolia."
+    "description": "Hybrid between Alyogyne huegelii and Alyogyne hakeifolia.",
+    "additional_info": "Hybrid between Alyogyne huegelii and Alyogyne hakeifolia."
   },
   {
     "botanical": "Alyogyne huegelii 'White Swan'",
@@ -876,7 +879,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Coastal Garden\nBorder Planting\nRevegetation and Restoration",
     "plant_type": "Woody perennial/subshrub",
-    "description": "A compact selection of sandhill sage, this charming subshrub common to coastal dune complexes from Monterey to Oregon reaches 1' high and 3' across. Soft and woolly white, this choice plant is tolerant of both wind and salt spray, making it an excellent choice for coastal gardens. It requires well-drained soils but is not particularly receptive to hot interior climates. Remove the flowering heads in late summer to maintain a tidy form and provide moderate summer water in coastal climates. Combines perfectly with Fragaria chiloensis 'Aulon'. Hardy to below 0F. Point Reyes, California."
+    "description": "A compact selection of sandhill sage, this charming subshrub common to coastal dune complexes from Monterey to Oregon reaches 1' high and 3' across. Soft and woolly white, this choice plant is tolerant of both wind and salt spray, making it an excellent choice for coastal gardens. It requires well-drained soils but is not particularly receptive to hot interior climates. Remove the flowering heads in late summer to maintain a tidy form and provide moderate summer water in coastal climates. Combines perfectly with Fragaria chiloensis 'Aulon'. Hardy to below 0F. Point Reyes, California.",
+    "additional_info": "A compact selection of sandhill sage, this charming subshrub common to coastal dune complexes from Monterey to Oregon reaches 1' high and 3' across. Soft and woolly white, this choice plant is tolerant of both wind and salt spray, making it an excellent choice for coastal gardens. It requires well-drained soils but is not particularly receptive to hot interior climates. Remove the flowering heads in late summer to maintain a tidy form and provide moderate summer water in coastal climates. Combines perfectly with Fragaria chiloensis 'Aulon'. Hardy to below 0F. Point Reyes, California."
   },
   {
     "botanical": "Banksia 'Schnapper Point'",
@@ -1184,7 +1188,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Container planting\nRock garden\nCoastal garden",
     "plant_type": "Perennial",
-    "description": "AKA Leucophyta brownii 'Silver Sand'"
+    "description": "AKA Leucophyta brownii 'Silver Sand'",
+    "additional_info": "AKA Leucophyta brownii 'Silver Sand'"
   },
   {
     "botanical": "Calycanthus occidentalis",
@@ -1331,7 +1336,8 @@ window.AVAILABILITY = {
     "soil": "Most soil types",
     "special_uses": "Small area groundcover\nErosion Control\nRevegetation and Restoration\nSlope planting\nCoastal garden\nDry garden\nShade garden",
     "plant_type": "Grass/grass-like perennial",
-    "description": "Low, spreading native species that is effective as a lawn substitute or ground cover. Extremely durable, it has withstood the foot traffic of children using the swing set in our garden. The thin, wiry leaves are a rich, dark green and rise above the spreading rhizomes to 12”. Consider large drifts for erosion control or for a meadow mixed with other native species. Assertive in moist soils and can be kept lower with mowing. Full sun or part shade with moderate to occasional water. Hardy to 10F. California."
+    "description": "Low, spreading native species that is effective as a lawn substitute or ground cover. Extremely durable, it has withstood the foot traffic of children using the swing set in our garden. The thin, wiry leaves are a rich, dark green and rise above the spreading rhizomes to 12”. Consider large drifts for erosion control or for a meadow mixed with other native species. Assertive in moist soils and can be kept lower with mowing. Full sun or part shade with moderate to occasional water. Hardy to 10F. California.",
+    "additional_info": "Low, spreading native species that is effective as a lawn substitute or ground cover. Extremely durable, it has withstood the foot traffic of children using the swing set in our garden. The thin, wiry leaves are a rich, dark green and rise above the spreading rhizomes to 12”. Consider large drifts for erosion control or for a meadow mixed with other native species. Assertive in moist soils and can be kept lower with mowing. Full sun or part shade with moderate to occasional water. Hardy to 10F. California."
   },
   {
     "botanical": "Carex testacea",
@@ -1672,7 +1678,8 @@ window.AVAILABILITY = {
     "soil": "Well drained / tolerates heavier soils",
     "special_uses": "Slope Planting\nCoastal Garden\nDry Garden\nErosion Control\nRevegetation and Restoration\nLarge area groundcover",
     "plant_type": "Evergreen shrub",
-    "description": "Rich, dark green leaves with medium blue flowers in early spring. Spreading habit to 3’ high if not crowded. Yankee Point is dependable, tough, and tolerant of heat and heavier soils if they drain modestly. Good for warmer, drier sites though supplemental summer water is recommended. Hardy to 10F."
+    "description": "Rich, dark green leaves with medium blue flowers in early spring. Spreading habit to 3’ high if not crowded. Yankee Point is dependable, tough, and tolerant of heat and heavier soils if they drain modestly. Good for warmer, drier sites though supplemental summer water is recommended. Hardy to 10F.",
+    "additional_info": "Rich, dark green leaves with medium blue flowers in early spring. Spreading habit to 3’ high if not crowded. Yankee Point is dependable, tough, and tolerant of heat and heavier soils if they drain modestly. Good for warmer, drier sites though supplemental summer water is recommended. Hardy to 10F."
   },
   {
     "botanical": "Ceanothus thyrsiflorus 'Oregon Mist'",
@@ -1880,7 +1887,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Border planting\nSlope planting\nDry garden\nSmall area groundcover\nCoastal garden",
     "plant_type": "Evergreen shrub",
-    "description": "Glowing pink flowers with deep orange centers conjure images of a medieval prankster but this sturdy Rockrose is no joker! Velvety grey-green leaves clothe the billowy shrub that grows 2 to 3 feet high and wide. Suited to the dry garden, border, or sunny slope.  As with all Rockrose provide full sun, well drained soil and infrequent water. Hardy 10F."
+    "description": "Glowing pink flowers with deep orange centers conjure images of a medieval prankster but this sturdy Rockrose is no joker! Velvety grey-green leaves clothe the billowy shrub that grows 2 to 3 feet high and wide. Suited to the dry garden, border, or sunny slope.  As with all Rockrose provide full sun, well drained soil and infrequent water. Hardy 10F.",
+    "additional_info": "Glowing pink flowers with deep orange centers conjure images of a medieval prankster but this sturdy Rockrose is no joker! Velvety grey-green leaves clothe the billowy shrub that grows 2 to 3 feet high and wide. Suited to the dry garden, border, or sunny slope.  As with all Rockrose provide full sun, well drained soil and infrequent water. Hardy 10F."
   },
   {
     "botanical": "Cistus x canescens 'Albus'",
@@ -2482,7 +2490,8 @@ window.AVAILABILITY = {
     "soil": "Well drained / tolerates heavier soils",
     "special_uses": "Border Planting\nSmall area groundcover\nSlope planting\nContainer planting\nRock garden\nCoastal garden\nShade garden\nWoodland planting\nErosion control",
     "plant_type": "Perennial",
-    "description": "More compact than E. karvinskianus, with slightly larger leaves and flowers opening lavender-pink with a bluish tint."
+    "description": "More compact than E. karvinskianus, with slightly larger leaves and flowers opening lavender-pink with a bluish tint.",
+    "additional_info": "More compact than E. karvinskianus, with slightly larger leaves and flowers opening lavender-pink with a bluish tint."
   },
   {
     "botanical": "Eriogonum fasciculatum 'Warriner Lytle'",
@@ -2510,7 +2519,8 @@ window.AVAILABILITY = {
     "soil": "Most soil types",
     "special_uses": "Dry garden",
     "plant_type": "Evergreen shrub",
-    "description": "Low, spreading form with dark green foliage to 18”. Tough, dependable groundcover for dry slopes. Consider mixing with Ceanothus or rosemary to provide year-round interest."
+    "description": "Low, spreading form with dark green foliage to 18”. Tough, dependable groundcover for dry slopes. Consider mixing with Ceanothus or rosemary to provide year-round interest.",
+    "additional_info": "Low, spreading form with dark green foliage to 18”. Tough, dependable groundcover for dry slopes. Consider mixing with Ceanothus or rosemary to provide year-round interest."
   },
   {
     "botanical": "Eriophyllum staechadifolium",
@@ -2816,7 +2826,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Container planting\nBorder planting\nCut Flower",
     "plant_type": "Perennial",
-    "description": "Lime-green flowers marked with a dark central eye."
+    "description": "Lime-green flowers marked with a dark central eye.",
+    "additional_info": "Lime-green flowers marked with a dark central eye."
   },
   {
     "botanical": "Festuca 'Siskiyou Blue'",
@@ -2844,7 +2855,8 @@ window.AVAILABILITY = {
     "soil": "Most soil types",
     "special_uses": "Border Planting\nAccent\nContainer Planting\nSlope Planting\nWoodland planting\nShade garden",
     "plant_type": "Grass/grass-like perennial",
-    "description": "A recent hybrid introduction (perhaps idahoensis x ovina glauca) from the Berkeley Botanic Garden offering luminous blue foliage and a strong, durable habit. At 2’ tall with an equal spread it is larger than most ovina glauca cultivars, and with its vivid icy-blue coloring, it is a bold presence in the garden that is difficult to ignore. It has also proven to be much longer lived than other F. glauca cultivars in our garden. Flowering stems appear in spring holding amber-colored heads 18” above the foliage. Use in mass for a stunning display. Hardy to 0F. Garden origin."
+    "description": "A recent hybrid introduction (perhaps idahoensis x ovina glauca) from the Berkeley Botanic Garden offering luminous blue foliage and a strong, durable habit. At 2’ tall with an equal spread it is larger than most ovina glauca cultivars, and with its vivid icy-blue coloring, it is a bold presence in the garden that is difficult to ignore. It has also proven to be much longer lived than other F. glauca cultivars in our garden. Flowering stems appear in spring holding amber-colored heads 18” above the foliage. Use in mass for a stunning display. Hardy to 0F. Garden origin.",
+    "additional_info": "A recent hybrid introduction (perhaps idahoensis x ovina glauca) from the Berkeley Botanic Garden offering luminous blue foliage and a strong, durable habit. At 2’ tall with an equal spread it is larger than most ovina glauca cultivars, and with its vivid icy-blue coloring, it is a bold presence in the garden that is difficult to ignore. It has also proven to be much longer lived than other F. glauca cultivars in our garden. Flowering stems appear in spring holding amber-colored heads 18” above the foliage. Use in mass for a stunning display. Hardy to 0F. Garden origin."
   },
   {
     "botanical": "Festuca amethystina 'Superba'",
@@ -3406,7 +3418,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Herb Garden\nCoastal Garden\nDry Garden\nBorder Planting",
     "plant_type": "Evergreen shrub",
-    "description": "Cross between stoechas and viridis.  Dense bright green foliage and dark purple flowers contrast with purple violet bracts.  Growing up to 3' tall by an equal spread makes this lavender an excellent choice for border planting, coastal and dry gardens.  Hardy to 20F."
+    "description": "Cross between stoechas and viridis.  Dense bright green foliage and dark purple flowers contrast with purple violet bracts.  Growing up to 3' tall by an equal spread makes this lavender an excellent choice for border planting, coastal and dry gardens.  Hardy to 20F.",
+    "additional_info": "Cross between stoechas and viridis.  Dense bright green foliage and dark purple flowers contrast with purple violet bracts.  Growing up to 3' tall by an equal spread makes this lavender an excellent choice for border planting, coastal and dry gardens.  Hardy to 20F."
   },
   {
     "botanical": "Lavandula 'Jennifer'",
@@ -4612,7 +4625,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Attracts Birds\nCut Flower\nContainer Planting\nBorder Planting",
     "plant_type": "Perennial",
-    "description": "Low and spreading, to 12”, with narrow, toothed leaves and handsome flowers that open blue then fade to violet-purple. This selection must have full sun or light shade in well-drained soil. A European hybrid developed from P. heterophyllus that commonly persists for 3 or 4 years, it is similar to the species, but with a slightly broader leaf.\n\nCommon name synonym: Beard tongue"
+    "description": "Low and spreading, to 12”, with narrow, toothed leaves and handsome flowers that open blue then fade to violet-purple. This selection must have full sun or light shade in well-drained soil. A European hybrid developed from P. heterophyllus that commonly persists for 3 or 4 years, it is similar to the species, but with a slightly broader leaf.\n\nCommon name synonym: Beard tongue",
+    "additional_info": "Low and spreading, to 12”, with narrow, toothed leaves and handsome flowers that open blue then fade to violet-purple. This selection must have full sun or light shade in well-drained soil. A European hybrid developed from P. heterophyllus that commonly persists for 3 or 4 years, it is similar to the species, but with a slightly broader leaf.\n\nCommon name synonym: Beard tongue"
   },
   {
     "botanical": "Phlomis angustifolia 'Toob'",
@@ -5041,7 +5055,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Rock garden",
     "plant_type": "Succulent",
-    "description": "Reddish brown stems. Slow-growing."
+    "description": "Reddish brown stems. Slow-growing.",
+    "additional_info": "Reddish brown stems. Slow-growing."
   },
   {
     "botanical": "Prostanthera ovalifolia 'Variegata'",
@@ -5074,7 +5089,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Hedge Planting\nScreen\nBorder Planting",
     "plant_type": "Evergreen shrub",
-    "description": "Variegated mint bush.  An erect evergreen shrub that will grow 4-6' tall with an equal spread.  The oval leaves have a marginal variegation, and tubular purple flowers bloom above foliage and branched stalks during the spring.  It can be used for hedges, screens & border plantings.  Hardy to 30F."
+    "description": "Variegated mint bush.  An erect evergreen shrub that will grow 4-6' tall with an equal spread.  The oval leaves have a marginal variegation, and tubular purple flowers bloom above foliage and branched stalks during the spring.  It can be used for hedges, screens & border plantings.  Hardy to 30F.",
+    "additional_info": "Variegated mint bush.  An erect evergreen shrub that will grow 4-6' tall with an equal spread.  The oval leaves have a marginal variegation, and tubular purple flowers bloom above foliage and branched stalks during the spring.  It can be used for hedges, screens & border plantings.  Hardy to 30F."
   },
   {
     "botanical": "Prostanthera rotundifolia",
@@ -5332,7 +5348,8 @@ window.AVAILABILITY = {
     "water": "Occasional",
     "soil": "Well drained",
     "plant_type": "Succulent",
-    "description": "More compact than straight lineolata."
+    "description": "More compact than straight lineolata.",
+    "additional_info": "More compact than straight lineolata."
   },
   {
     "botanical": "Sagina subulata 'Lime Moss'",
@@ -5389,7 +5406,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Dry Garden\nBorder Planting",
     "plant_type": "Perennial",
-    "description": "Sage.  A unique sage which adds sparkling effect in the summer garden with its wonderful two-toned red and white flowers.  Fast growing salvia from 2' tall with an equal spread.  It can adapt to full sun as well as on part shade with minimal irrigation.  Attractive to hummingbirds and hardy to 15F."
+    "description": "Sage.  A unique sage which adds sparkling effect in the summer garden with its wonderful two-toned red and white flowers.  Fast growing salvia from 2' tall with an equal spread.  It can adapt to full sun as well as on part shade with minimal irrigation.  Attractive to hummingbirds and hardy to 15F.",
+    "additional_info": "Sage.  A unique sage which adds sparkling effect in the summer garden with its wonderful two-toned red and white flowers.  Fast growing salvia from 2' tall with an equal spread.  It can adapt to full sun as well as on part shade with minimal irrigation.  Attractive to hummingbirds and hardy to 15F."
   },
   {
     "botanical": "Salvia chamaedryoides",
@@ -5417,7 +5435,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Border planting\nSmall area groundcover",
     "plant_type": "Woody perennial/subshrub",
-    "description": "Germander sage. Evergreen perennial with small, silvery leaves forming the perfect backdrop for the radiant blue flowers. A spreading sage to 3’ wide with many ascending stems to 2’ when in bloom eventually forming a small mound. Flowers borne during warm periods throughout the growing season peak in early summer and again in fall. Tolerant of light shade and modest drought, plants are best suited to full sun and well-drained soils. Prune spent flowers for repeat blooming. Moderate water. Hardy to 10F. Texas, Mexico."
+    "description": "Germander sage. Evergreen perennial with small, silvery leaves forming the perfect backdrop for the radiant blue flowers. A spreading sage to 3’ wide with many ascending stems to 2’ when in bloom eventually forming a small mound. Flowers borne during warm periods throughout the growing season peak in early summer and again in fall. Tolerant of light shade and modest drought, plants are best suited to full sun and well-drained soils. Prune spent flowers for repeat blooming. Moderate water. Hardy to 10F. Texas, Mexico.",
+    "additional_info": "Germander sage. Evergreen perennial with small, silvery leaves forming the perfect backdrop for the radiant blue flowers. A spreading sage to 3’ wide with many ascending stems to 2’ when in bloom eventually forming a small mound. Flowers borne during warm periods throughout the growing season peak in early summer and again in fall. Tolerant of light shade and modest drought, plants are best suited to full sun and well-drained soils. Prune spent flowers for repeat blooming. Moderate water. Hardy to 10F. Texas, Mexico."
   },
   {
     "botanical": "Salvia chamaedryoides 'Marine Blue'",
@@ -5642,7 +5661,8 @@ window.AVAILABILITY = {
     "soil": "Moist / well drained",
     "special_uses": "Attracts birds\nAttracts butterflies",
     "plant_type": "Evergreen shrub",
-    "description": "Deer resistant"
+    "description": "Deer resistant",
+    "additional_info": "Deer resistant"
   },
   {
     "botanical": "Santolina 'Little Nicky'",
@@ -5837,7 +5857,8 @@ window.AVAILABILITY = {
     "soil": "Most soil types",
     "special_uses": "Border Planting\nSmall area groundcover",
     "plant_type": "Perennial",
-    "description": "Similar to ‘Butterfly Blue’ but with soft pink flowers."
+    "description": "Similar to ‘Butterfly Blue’ but with soft pink flowers.",
+    "additional_info": "Similar to ‘Butterfly Blue’ but with soft pink flowers."
   },
   {
     "botanical": "Sedum album",
@@ -6034,7 +6055,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Rock Garden\nDry Garden\nBorder Planting\nContainer Planting",
     "plant_type": "Succulent",
-    "description": "Also syn: S. spurium 'Schorbuser Blut'.  Foliage turns vibrant orange-red in fall."
+    "description": "Also syn: S. spurium 'Schorbuser Blut'.  Foliage turns vibrant orange-red in fall.",
+    "additional_info": "Also syn: S. spurium 'Schorbuser Blut'.  Foliage turns vibrant orange-red in fall."
   },
   {
     "botanical": "Senna artemisioides",
@@ -6125,7 +6147,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Border planting\nContainer Planting",
     "plant_type": "Perennial",
-    "description": "Fleshy leaves on prostrate stems exhibit a brilliant white variegation. Plants form a tidy white mound to 6” high with white flowers on wiry stems in spring. Moderate water. Garden origin."
+    "description": "Fleshy leaves on prostrate stems exhibit a brilliant white variegation. Plants form a tidy white mound to 6” high with white flowers on wiry stems in spring. Moderate water. Garden origin.",
+    "additional_info": "Fleshy leaves on prostrate stems exhibit a brilliant white variegation. Plants form a tidy white mound to 6” high with white flowers on wiry stems in spring. Moderate water. Garden origin."
   },
   {
     "botanical": "Sisyrinchium 'Californian Skies'",
@@ -6153,7 +6176,8 @@ window.AVAILABILITY = {
     "soil": "Most soil types",
     "special_uses": "Border Planting\nContainer Planting\nCoastal Garden",
     "plant_type": "Perennial",
-    "description": "Blue eye-grass. This robust English selection of blue-eyed grass forms a tidy clump of fresh blue-green leaves to 10 inches tall. The sky blue spring flowers are a bit larger than most and often continue into summer in coastal gardens. An excellent choice for meadow and coastal prairie gardens, it also effective in containers and mixed borders. Hardy to 10F."
+    "description": "Blue eye-grass. This robust English selection of blue-eyed grass forms a tidy clump of fresh blue-green leaves to 10 inches tall. The sky blue spring flowers are a bit larger than most and often continue into summer in coastal gardens. An excellent choice for meadow and coastal prairie gardens, it also effective in containers and mixed borders. Hardy to 10F.",
+    "additional_info": "Blue eye-grass. This robust English selection of blue-eyed grass forms a tidy clump of fresh blue-green leaves to 10 inches tall. The sky blue spring flowers are a bit larger than most and often continue into summer in coastal gardens. An excellent choice for meadow and coastal prairie gardens, it also effective in containers and mixed borders. Hardy to 10F."
   },
   {
     "botanical": "Sisyrinchium 'Janet Denman'",
@@ -6335,7 +6359,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Cut Flower\nContainer planting\nRock garden\nTrellis/Wall planting\nAccent",
     "plant_type": "Perennial",
-    "description": "'Newleaze Coral' is a small shrub with an upright habit and generous quantities of 1\", cupped, silky-textured flowers that will bloom until the first frost. They will not tolerate damp soil in winter. Wait until spring to prune, when new shoots are visible. Sun-loving, they will only tolerate light dappled shade. Suggested companion: Melianthus major."
+    "description": "'Newleaze Coral' is a small shrub with an upright habit and generous quantities of 1\", cupped, silky-textured flowers that will bloom until the first frost. They will not tolerate damp soil in winter. Wait until spring to prune, when new shoots are visible. Sun-loving, they will only tolerate light dappled shade. Suggested companion: Melianthus major.",
+    "additional_info": "'Newleaze Coral' is a small shrub with an upright habit and generous quantities of 1\", cupped, silky-textured flowers that will bloom until the first frost. They will not tolerate damp soil in winter. Wait until spring to prune, when new shoots are visible. Sun-loving, they will only tolerate light dappled shade. Suggested companion: Melianthus major."
   },
   {
     "botanical": "Stachys byzantina 'Silver Carpet'",
@@ -6392,7 +6417,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Border Planting",
     "plant_type": "Woody perennial/subshrub",
-    "description": "Mexican bush marigold. Herbaceous evergreen perennial, a native to Arizona and northern Mexico. The highly aromatic, fine textured medium green leaves are arranged on brittle stems. Yellow-orange daisy-like flowers provide intense color from winter-spring. Growing up to 3 feet tall by 3 feet wide, makes it a good choice for border plantings. Hardy to 25F."
+    "description": "Mexican bush marigold. Herbaceous evergreen perennial, a native to Arizona and northern Mexico. The highly aromatic, fine textured medium green leaves are arranged on brittle stems. Yellow-orange daisy-like flowers provide intense color from winter-spring. Growing up to 3 feet tall by 3 feet wide, makes it a good choice for border plantings. Hardy to 25F.",
+    "additional_info": "Mexican bush marigold. Herbaceous evergreen perennial, a native to Arizona and northern Mexico. The highly aromatic, fine textured medium green leaves are arranged on brittle stems. Yellow-orange daisy-like flowers provide intense color from winter-spring. Growing up to 3 feet tall by 3 feet wide, makes it a good choice for border plantings. Hardy to 25F."
   },
   {
     "botanical": "Tanacetum parthenium 'Aureum'",
@@ -6761,7 +6787,8 @@ window.AVAILABILITY = {
     "soil": "Well drained",
     "special_uses": "Attracts Butterflies\nBorder Planting",
     "plant_type": "Perennial",
-    "description": "Cedros Island Verbena. This Rancho Santa Ana Botanic Garden selection forms a tidy mound to 3’ high with an 4' spread. The deeply cut mid-green leaves are typical for the species and held densely on the stems. Light pink flowers on 8” stems form cloud-like above the foliage most of the year in coastal California. An exceptional choice in dry borders and it is especially effective mixed with native Salvias and Eriogoniums. Cedros Island verbena is one of the best butterfly plants in our garden. Hardy to 25F."
+    "description": "Cedros Island Verbena. This Rancho Santa Ana Botanic Garden selection forms a tidy mound to 3’ high with an 4' spread. The deeply cut mid-green leaves are typical for the species and held densely on the stems. Light pink flowers on 8” stems form cloud-like above the foliage most of the year in coastal California. An exceptional choice in dry borders and it is especially effective mixed with native Salvias and Eriogoniums. Cedros Island verbena is one of the best butterfly plants in our garden. Hardy to 25F.",
+    "additional_info": "Cedros Island Verbena. This Rancho Santa Ana Botanic Garden selection forms a tidy mound to 3’ high with an 4' spread. The deeply cut mid-green leaves are typical for the species and held densely on the stems. Light pink flowers on 8” stems form cloud-like above the foliage most of the year in coastal California. An exceptional choice in dry borders and it is especially effective mixed with native Salvias and Eriogoniums. Cedros Island verbena is one of the best butterfly plants in our garden. Hardy to 25F."
   },
   {
     "botanical": "Viola 'Etain'",
@@ -6789,7 +6816,8 @@ window.AVAILABILITY = {
     "soil": "Most soil types",
     "special_uses": "Border Planting\nContainer Planting",
     "plant_type": "Perennial",
-    "description": "Short-lived perennial with scented 2” flowers colored with a creamy face and edged with narrow soft purple borders and don’t forget the tiny orange eye. These cheerful colors are held on 4” stems most of the year in our garden and act as a strong winter anti-depressant! Full sun or light shade with regular water. Hardy to 10F. Garden origin."
+    "description": "Short-lived perennial with scented 2” flowers colored with a creamy face and edged with narrow soft purple borders and don’t forget the tiny orange eye. These cheerful colors are held on 4” stems most of the year in our garden and act as a strong winter anti-depressant! Full sun or light shade with regular water. Hardy to 10F. Garden origin.",
+    "additional_info": "Short-lived perennial with scented 2” flowers colored with a creamy face and edged with narrow soft purple borders and don’t forget the tiny orange eye. These cheerful colors are held on 4” stems most of the year in our garden and act as a strong winter anti-depressant! Full sun or light shade with regular water. Hardy to 10F. Garden origin."
   },
   {
     "botanical": "Washingtonia filifera",

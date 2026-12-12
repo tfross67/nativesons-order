@@ -14,7 +14,7 @@
   <link rel="shortcut icon" href="icon-192.png" type="image/png">
   <title>Native Sons — Smart Plant Search</title>
   <meta name="description" content="Search Native Sons Wholesale Nursery availability by color, size, water needs, or natural-language description. Browse perennials, shrubs, grasses, succulents, and trees.">
-  <meta name="build" content="20261104-04">
+  <meta name="build" content="20261212-01">
   <!-- === View-mode preset (table default) ===
        Runs synchronously before <body> renders to avoid flash-of-cards.
        The CSS in <style> reacts to body.view-table / body.view-card.
@@ -1139,7 +1139,7 @@
       .ns-root .results-toolbar::after {
         content: "›";
         position: absolute;
-        right: 6px;
+        right: calc(6px + var(--ns-sort-chip, 0px));
         top: var(--tab-rail-mid, 50%);
         transform: translateY(-50%);
         /* A small round button matching the rail's own chrome, so the arrow
@@ -6046,6 +6046,62 @@
          column keeps its room at any width where the table renders. */
       body .ns-root table.list tbody td.add-cell      { width: 12%; }
     }
+
+    /* === Mobile toolbar: the sort select joins the filter-chip row (2026-12-12)
+       Two earlier attempts at this merge were backed out. Both failures were
+       mechanical, and both are fixed here:
+
+       1. The select was left at its intrinsic width, so on a phone it clipped
+          its own selected label ("Name (A–…"). It is now a fixed-width chip
+          (124px) and the two price options are labelled "Price ↑ / Price ↓"
+          so the longest label fits inside that width.
+       2. The rail's scroll chevron (`.results-toolbar::after`, pinned to the
+          toolbar's right edge) landed on the select's border once the select
+          moved onto the rail's row. The chevron is now offset by
+          --ns-sort-chip, the same width the chip occupies, so the two cannot
+          collide — change the chip width and the chevron follows.
+
+       Kept in its own block at the end of the sheet on purpose: the base
+       .sort-select rules at ~line 1037 declare width/font-size/padding, and a
+       same-specificity override written earlier in the file loses to them
+       regardless of the media query. */
+    @media (max-width: 600px) {
+      .ns-root .results-toolbar {
+        --ns-sort-chip: 132px;   /* 124px chip + 8px row gap */
+        flex-wrap: nowrap;
+        row-gap: 0;
+        align-items: center;
+        gap: 8px;
+      }
+      .ns-root .sort-tabs { flex: 1 1 0; min-width: 0; }
+      .ns-root .sort-select-label { order: 1; flex: 0 0 auto; margin: 0; gap: 0; }
+      .ns-root .sort-select {
+        width: auto;
+        max-width: 150px;
+        min-height: 40px;
+        font-size: 12.5px;
+        padding: 5px 24px 5px 12px;
+        border-radius: 999px;
+      }
+    }
+    /* ≤360px the merged row stops working: the rail drops to ~160px and the
+       scroll chevron lands on the second chip's own count ("Perennials 12…").
+       Below this width the old two-row stack is the better layout — rail
+       full-width, sort on its own line. The script only writes
+       --ns-sort-chip from 361px up, so the chevron returns to right:6px here. */
+    @media (max-width: 360px) {
+      .ns-root .results-toolbar { --ns-sort-chip: 0px; flex-wrap: wrap; row-gap: 6px; }
+      .ns-root .sort-tabs { flex: 1 1 100%; }
+      .ns-root .sort-select-label { order: 2; }
+      .ns-root .sort-select {
+        width: auto;
+        max-width: none;
+        min-height: 44px;
+        font-size: 12.5px;
+        padding: 5px 28px 5px 10px;
+        border-radius: 6px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -6108,7 +6164,7 @@
       <img src="logo.jpg" alt="Native Sons Wholesale Nursery" class="signin-logo">
       <h1 class="signin-title">Office sign-in</h1>
       <p class="signin-subtitle">Sign in to enter orders on behalf of customers.</p>
-      <p class="signin-version" style="font-size:10px;color:#999;margin:-8px 0 12px 0;">Build 20261104-04</p>
+      <p class="signin-version" style="font-size:10px;color:#999;margin:-8px 0 12px 0;">Build 20261212-01</p>
       <label class="form-field">
         <span>Password</span>
         <input type="password" id="signInPassword" required autocomplete="off" data-form-type="other" autofocus>
@@ -6282,9 +6338,9 @@
           <option value="relevance">Relevance</option>
           <option value="name-asc" selected>Name (A–Z)</option>
           <option value="name-desc">Name (Z–A)</option>
-          <option value="price-asc">Price (low → high)</option>
-          <option value="price-desc">Price (high → low)</option>
-          <option value="bloom-first">In bloom first</option>
+          <option value="price-asc">Price ↑</option>
+          <option value="price-desc">Price ↓</option>
+          <option value="bloom-first">Bloom first</option>
         </select>
       </label>
     </div>
@@ -8945,6 +9001,18 @@
         const railRect = tabs.getBoundingClientRect();
         const railMid = Math.round(railRect.top - tbRect.top + railRect.height / 2);
         toolbar.style.setProperty('--tab-rail-mid', railMid + 'px');
+        // ≤600px the sort select shares this row, so the chevron is shifted
+        // left by the chip's own width (2026-12-12). Measured rather than
+        // hard-coded: the select is width:auto (sized by its widest option),
+        // so a literal offset in the stylesheet drifts the moment an option
+        // label changes.
+        const sortLabelEl = document.querySelector('.sort-select-label');
+        if (sortLabelEl && window.matchMedia('(min-width: 361px) and (max-width: 600px)').matches) {
+          toolbar.style.setProperty('--ns-sort-chip',
+            (Math.round(sortLabelEl.getBoundingClientRect().width) + 8) + 'px');
+        } else {
+          toolbar.style.removeProperty('--ns-sort-chip');
+        }
       }
       const sortTabsEl = document.querySelector('.sort-tabs');
       sortTabsEl?.addEventListener('scroll', updateFilterChipsOverflow, { passive: true });
@@ -8959,6 +9027,7 @@
         );
       }
       updateFilterChipsOverflow();
+      document.getElementById('sortBy')?.addEventListener('change', updateFilterChipsOverflow);
 
       // Sync input value both directions. Typing in the main input
       // updates the sticky; typing in the sticky updates the main.

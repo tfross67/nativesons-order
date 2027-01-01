@@ -1,8 +1,8 @@
 /* Native Sons Weekly Availability - generated */
 /*global window */
 window.AVAILABILITY = {
-  "week": "Week of December 14th, 2026",
-  "generated": "2026-12-11",
+  "week": "Week of January 4th, 2027",
+  "generated": "2027-01-01",
   "source": "Native Sons Wholesale Nursery weekly availability list",
   "contact": {"email": "orders@nativeson.com", "phone": "805.481.5996"},
   "plants": [
@@ -591,59 +591,6 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "A Nevin Smith introduction that may be a hybrid with A. canescens. Possesses gray-green leaves and purplish, cinnamon bark. Reaches approximately 10' tall."
-  },
-  {
-    "botanical": "Arctostaphylos nipumu",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 24.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Nipomo Mesa manzanita",
-    "origin": "California",
-    "height": "6-8'",
-    "width": "6-8'",
-    "hardiness": "10",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "White",
-    "flower_time": "Spring",
-    "foliage": "Green",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "plant_type": "Evergreen shrub"
-  },
-  {
-    "botanical": "Arctostaphylos x media 'Humboldt Mystery'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 8.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Humboldt Mystery manzanita",
-    "origin": "California",
-    "plant_type": "Evergreen shrub",
-    "exposure": "Full sun - Partial shade",
-    "flower_color": "Light pink to white",
-    "flower_time": "Winter",
-    "height": "4-6'",
-    "width": "6-8'",
-    "foliage": "Dark green",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "special_uses": "Attracts birds\nAttracts butterflies\nCalifornia Native\nAccent",
-    "hardiness": "0"
   },
   {
     "botanical": "Armeria caespitosa 'Alba'",
@@ -1303,35 +1250,6 @@ window.AVAILABILITY = {
     "additional_info": "A mid-sized hybrid to 5’ tall with an arching 8’ spread. Consistent early bloomer with warty green leaves and brilliant clear blue flowers in button-like clusters. It has performed well in both partial shade and full sun with minimal supplemental water. This strong Dara Emery selection is a dependable medium-sized shrub that deserves greater attention from California gardeners. Hardy to 15F."
   },
   {
-    "botanical": "Ceanothus 'Joyce Coulter'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.35,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "California lilac",
-    "origin": "Garden hybrid",
-    "height": "3-4'",
-    "width": "8-10'",
-    "hardiness": "15",
-    "exposure": "Full sun on coast - Shade inland",
-    "flower_color": "Medium blue",
-    "flower_time": "Spring",
-    "foliage": "Green, wrinkled and glossy texture",
-    "water": "Moderate",
-    "soil": "Well drained / tolerates heavier soils",
-    "special_uses": "Slope planting\nDry garden\nCoastal garden\nShade garden\nLarge area groundcover",
-    "plant_type": "Evergreen shrub",
-    "description": "A mounding cultivar that is best used for covering large areas where its sprawling habit can be appreciated. However when used in small gardens it responds well to pruning. Flowers are medium-blue in 5” spike-like clusters that appear in mid-spring. It grows to 3’ tall and 12’ across with narrow, shiny, wrinkled green leaves. Tolerant of heavy soil and regular garden water. Plants actually prefer partial shade in warm inland locations with regular water. Hardy to 20F.",
-    "additional_info": "A mounding cultivar that is best used for covering large areas where its sprawling habit can be appreciated. However when used in small gardens it responds well to pruning. Flowers are medium-blue in 5” spike-like clusters that appear in mid-spring. It grows to 3’ tall and 12’ across with narrow, shiny, wrinkled green leaves. Tolerant of heavy soil and regular garden water. Plants actually prefer partial shade in warm inland locations with regular water. Hardy to 20F."
-  },
-  {
     "botanical": "Ceanothus 'Remote Blue'",
     "section": "General Nursery",
     "sizes": [
@@ -1498,35 +1416,6 @@ window.AVAILABILITY = {
     "plant_type": "Evergreen shrub",
     "description": "A Cistus Introduction.",
     "additional_info": "A Cistus Introduction."
-  },
-  {
-    "botanical": "Ceanothus thyrs. var. gris. 'Yankee Point'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.35,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Yankee Point ceanothus",
-    "origin": "California",
-    "height": "2-3'",
-    "width": "8-10'",
-    "hardiness": "10",
-    "exposure": "Full sun",
-    "flower_color": "Deep blue",
-    "flower_time": "Spring",
-    "foliage": "Dark green",
-    "water": "Occasional",
-    "soil": "Well drained / tolerates heavier soils",
-    "special_uses": "Slope Planting\nCoastal Garden\nDry Garden\nErosion Control\nRevegetation and Restoration\nLarge area groundcover",
-    "plant_type": "Evergreen shrub",
-    "description": "Rich, dark green leaves with medium blue flowers in early spring. Spreading habit to 3’ high if not crowded. Yankee Point is dependable, tough, and tolerant of heat and heavier soils if they drain modestly. Good for warmer, drier sites though supplemental summer water is recommended. Hardy to 10F.",
-    "additional_info": "Rich, dark green leaves with medium blue flowers in early spring. Spreading habit to 3’ high if not crowded. Yankee Point is dependable, tough, and tolerant of heat and heavier soils if they drain modestly. Good for warmer, drier sites though supplemental summer water is recommended. Hardy to 10F."
   },
   {
     "botanical": "Ceanothus thyrsiflorus 'Oregon Mist'",
@@ -3529,32 +3418,6 @@ window.AVAILABILITY = {
     "additional_info": "Compact habit to 3’ with both light and dark blue flower characteristics. This is the variety most commonly used for perfumery in the rocky soils of Provence. Hardy to 15F. Deer resistant."
   },
   {
-    "botanical": "Lavandula x intermedia 'Romana'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.35,
-        "order": ""
-      }
-    ],
-    "common": "Lavender",
-    "height": "2-3'",
-    "width": "2-3'",
-    "flower_color": "Lavender",
-    "flower_time": "Summer",
-    "origin": "Hybrid",
-    "plant_type": "Woody perennial - Subshrub",
-    "exposure": "Full sun",
-    "foliage": "Gray green",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "hardiness": "15",
-    "bloom": false,
-    "bud": false,
-    "new": false
-  },
-  {
     "botanical": "Leonotis leonurus 'Variegata'",
     "section": "General Nursery",
     "sizes": [
@@ -3671,88 +3534,6 @@ window.AVAILABILITY = {
     "plant_type": "Perennial"
   },
   {
-    "botanical": "Leucadendron 'Cloudbank Ginny'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 28.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "No common name",
-    "origin": "South Africa",
-    "height": "4-6'",
-    "width": "4-6'",
-    "hardiness": "30",
-    "exposure": "Full sun",
-    "flower_color": "Orange",
-    "flower_time": "Spring",
-    "foliage": "Green with silver edges",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "plant_type": "Evergreen shrub",
-    "description": "Leucadendron discolor x L. gandogeri",
-    "additional_info": "Leucadendron discolor x L. gandogeri"
-  },
-  {
-    "botanical": "Leucadendron 'Hawaii Sunrise'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 30.0,
-        "order": ""
-      }
-    ],
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "common": "Sunrise Royal Hawaiian Cone Bush",
-    "origin": "Hybrid",
-    "height": "3-4'",
-    "width": "2-3'",
-    "hardiness": "25",
-    "exposure": "Full sun",
-    "flower_color": "Yellow",
-    "flower_time": "Winter - Spring",
-    "foliage": "Gray green w/red tips",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "special_uses": "Container planting\nCut Flower\nFall color",
-    "plant_type": "Evergreen shrub"
-  },
-  {
-    "botanical": "Leucadendron 'Inca Gold'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 28.0,
-        "order": ""
-      }
-    ],
-    "common": "Conebush",
-    "height": "4-6'",
-    "width": "4-6'",
-    "flower_color": "Yellow",
-    "flower_time": "Fall - Winter - Spring",
-    "origin": "South Africa",
-    "plant_type": "Evergreen shrub",
-    "exposure": "Full sun",
-    "foliage": "Yellow Green",
-    "water": "Occasional",
-    "soil": "Well drained",
-    "special_uses": "Hedge Planting",
-    "hardiness": "25",
-    "bloom": false,
-    "bud": false,
-    "new": false
-  },
-  {
     "botanical": "Leucadendron 'Pisa'",
     "section": "General Nursery",
     "sizes": [
@@ -3784,35 +3565,6 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "This is a vigorous grower, becoming a dense, evergreen erect shrub to 8 feet tall with silvery gray-green leaves that twist along the length of the leaf, a characteristic that can help to identify this cultivar when out of bloom. The \"flowers\" consist of lime-sulfur bracts surrounding a large silver female cone in late spring and early summer on stems to 3 feet long. Plant in full sun, in well-drained soil and avoid over fertilizing - don't use fertilizer with phosphorus. Water moderately to occasionally. This plant takes seaside conditions and is frost hardy (down to approximately 20 degrees F)."
-  },
-  {
-    "botanical": "Leucadendron 'Red Gem'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "5gal",
-        "price": 26.0,
-        "order": ""
-      }
-    ],
-    "common": "No common name",
-    "height": "2-3'",
-    "width": "2-3'",
-    "flower_color": "Yellow and red",
-    "flower_time": "Summer",
-    "origin": "Garden hybrid",
-    "plant_type": "Evergreen shrub",
-    "exposure": "Full sun",
-    "foliage": "Silver green w/red highlights",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Border Planting\nCut Flower",
-    "hardiness": "25",
-    "description": "Compact shrub with rich green leaves marked by a hint of red at the margins. Red bracts subtend yellow flowers in late winter and early spring. Garden origin.",
-    "bloom": false,
-    "bud": false,
-    "new": false,
-    "additional_info": "Compact shrub with rich green leaves marked by a hint of red at the margins. Red bracts subtend yellow flowers in late winter and early spring. Garden origin."
   },
   {
     "botanical": "Leucadendron galpinii",
@@ -6029,35 +5781,6 @@ window.AVAILABILITY = {
     "additional_info": "Blue-eyed grass. A tightlly, sturdy selection growing up to 8\" tall with broad blades and large, purple blue flowers. In moist siituations it displays a little dormancy. Good choice for coastal, dry or rock gardens in sun or part shade. Hardy to 10F."
   },
   {
-    "botanical": "Sisyrinchium californicum",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.25,
-        "order": ""
-      }
-    ],
-    "common": "Golden-eyed grass",
-    "height": "12-18\"",
-    "width": "8-12\"",
-    "flower_color": "Yellow",
-    "flower_time": "Summer",
-    "origin": "California",
-    "plant_type": "Perennial",
-    "exposure": "Full sun - Partial shade",
-    "foliage": "Dull green",
-    "water": "Regular",
-    "soil": "Most soil types",
-    "special_uses": "Coastal Garden\nContainer Planting\nBorder Planting",
-    "hardiness": "15",
-    "description": "Golden-eyed grass. Gray green leaves to 16” and a bit broader than those of blue-eyed grass. Yellow flowers open from May to June. Good choice for wet, poorly drained sites. It can be invasive in favorable situations. Regular water. Hardy to 15F.",
-    "bloom": true,
-    "bud": false,
-    "new": false,
-    "additional_info": "Golden-eyed grass. Gray green leaves to 16” and a bit broader than those of blue-eyed grass. Yellow flowers open from May to June. Good choice for wet, poorly drained sites. It can be invasive in favorable situations. Regular water. Hardy to 15F."
-  },
-  {
     "botanical": "Sphaeralcea 'Newleaze Coral'",
     "section": "General Nursery",
     "sizes": [
@@ -6343,33 +6066,6 @@ window.AVAILABILITY = {
     "bud": false,
     "new": false,
     "additional_info": "Wild thyme. Aromatic, dwarf shrub to 4” with trailing stems, tiny, rounded leaves, and pink flowers. Hardy to 5F. Northern Europe."
-  },
-  {
-    "botanical": "Tulbaghia x 'Ashanti'",
-    "section": "General Nursery",
-    "sizes": [
-      {
-        "container": "1gal",
-        "price": 6.25,
-        "order": ""
-      }
-    ],
-    "common": "Society garlic",
-    "height": "12-18\"",
-    "width": "18-24\"",
-    "flower_color": "Lavender pink",
-    "flower_time": "Spring - Summer",
-    "origin": "Hybrid",
-    "plant_type": "Perennial",
-    "exposure": "Full sun",
-    "foliage": "Gray green",
-    "water": "Moderate",
-    "soil": "Well drained",
-    "special_uses": "Border planting\nContainer planting\nCoastal garden",
-    "hardiness": "20",
-    "bloom": true,
-    "bud": false,
-    "new": false
   },
   {
     "botanical": "Ugni molinae",
